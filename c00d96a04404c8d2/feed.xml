@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 12:51:24 -0500</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 15:51:37 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Spain&#x27;s right-wing bloc on track for a majority as Sánchez era nears its end</title>
+<link>https://www.bbc.com/news/live/ck1ew0l2dj6dt</link>
+<guid isPermaLink="false">alert-2026-11-29::https://www.bbc.com/news/live/ck1ew0l2dj6dt</guid>
+<pubDate>Sun, 29 Nov 2026 15:51:37 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>With about 36% counted, Feijóo's PP leads with 133 seats and Vox has 49 (184 with UPN), past the 176 needed in Congress; Sánchez's PSOE has 119. Turnout hit a record 68.1% by 6 PM, and Vox would enter a national government for the first time since 1975.</p>]]></description>
+<content:encoded><![CDATA[<p>With about 36% counted, Feijóo's PP leads with 133 seats and Vox has 49 (184 with UPN), past the 176 needed in Congress; Sánchez's PSOE has 119. Turnout hit a record 68.1% by 6 PM, and Vox would enter a national government for the first time since 1975.</p>]]></content:encoded>
+</item>
 <item>
 <title>Cygnus XL launches to the ISS on Falcon 9</title>
 <link>https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/</link>
@@ -5865,15 +5874,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>United American Indians of New England are seeking an order after the town dropped its customary stage for National Day of Mourning speakers.</p>]]></description>
 <content:encoded><![CDATA[<p>United American Indians of New England are seeking an order after the town dropped its customary stage for National Day of Mourning speakers.</p>]]></content:encoded>
-</item>
-<item>
-<title>Northeast household spending jumps</title>
-<link>https://www.wbur.org/news/2026/11/19/household-spending-in-northeast-shot-up-in-one-year</link>
-<guid isPermaLink="false">brief-2026-11-20::https://www.wbur.org/news/2026/11/19/household-spending-in-northeast-shot-up-in-one-year</guid>
-<pubDate>Fri, 20 Nov 2026 06:45:00 -0500</pubDate>
-<category>Local news</category>
-<description><![CDATA[<p>It averaged $91,698 in 2025, about 10% more than in 2024 and nearly $10,000 above the national average (BLS).</p>]]></description>
-<content:encoded><![CDATA[<p>It averaged $91,698 in 2025, about 10% more than in 2024 and nearly $10,000 above the national average (BLS).</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
