@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 09:56:52 -0500</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 10:50:32 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nvidia and SpaceX unveil Kyber Galaxy, an orbital AI computer for Starmind satellites</title>
+<link>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</link>
+<guid isPermaLink="false">alert-2026-12-01::https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</guid>
+<pubDate>Tue, 01 Dec 2026 10:50:32 -0500</pubDate>
+<category>Space</category>
+<description><![CDATA[<p>At GTC Washington, Nvidia announced Kyber Galaxy, a radiation-tolerant system with 72 Rubin GPUs and 36 Vera CPUs that it co-designed with SpaceX for orbital data centers. It is about one-third the size of the ground version, and the first launch is planned for 2027.</p>]]></description>
+<content:encoded><![CDATA[<p>At GTC Washington, Nvidia announced Kyber Galaxy, a radiation-tolerant system with 72 Rubin GPUs and 36 Vera CPUs that it co-designed with SpaceX for orbital data centers. It is about one-third the size of the ground version, and the first launch is planned for 2027.</p>]]></content:encoded>
+</item>
 <item>
 <title>Eisenkot seals coalition deals with Bennett and Lapid, moving to replace Netanyahu</title>
 <link>https://www.timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government/</link>
@@ -5897,15 +5906,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>A "security threat" Saturday drew dozens of officers with K-9s and delayed Martha's Vineyard ferries. Police said there was no active threat and cleared the scene by 9:30 PM.</p>]]></description>
 <content:encoded><![CDATA[<p>A "security threat" Saturday drew dozens of officers with K-9s and delayed Martha's Vineyard ferries. Police said there was no active threat and cleared the scene by 9:30 PM.</p>]]></content:encoded>
-</item>
-<item>
-<title>Lesley sells part of its Cambridge Doble campus (paywall)</title>
-<link>https://www.bostonglobe.com/2026/11/22/metro/lesley-university-quad-doble/</link>
-<guid isPermaLink="false">brief-2026-11-22::https://www.bostonglobe.com/2026/11/22/metro/lesley-university-quad-doble/</guid>
-<pubDate>Sun, 22 Nov 2026 06:45:00 -0500</pubDate>
-<category>Local news</category>
-<description><![CDATA[<p>The struggling university has listed the "Quad at Doble" and has already sold 29 properties for $141M.</p>]]></description>
-<content:encoded><![CDATA[<p>The struggling university has listed the "Quad at Doble" and has already sold 29 properties for $141M.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
