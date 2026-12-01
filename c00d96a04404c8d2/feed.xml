@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 06:58:31 -0500</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 09:56:52 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Eisenkot seals coalition deals with Bennett and Lapid, moving to replace Netanyahu</title>
+<link>https://www.timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government/</link>
+<guid isPermaLink="false">alert-2026-12-01::https://www.timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government/</guid>
+<pubDate>Tue, 01 Dec 2026 09:56:52 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Gadi Eisenkot says every party in his bloc, including Naftali Bennett's and Yair Lapid's, has agreed coalition terms, and he plans to bring Israel's 38th government to the Knesset for approval soon. His mandate to form a government runs until Dec. 6.</p>]]></description>
+<content:encoded><![CDATA[<p>Gadi Eisenkot says every party in his bloc, including Naftali Bennett's and Yair Lapid's, has agreed coalition terms, and he plans to bring Israel's 38th government to the Knesset for approval soon. His mandate to form a government runs until Dec. 6.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Tuesday, Dec 1</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5897,15 +5906,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>The struggling university has listed the "Quad at Doble" and has already sold 29 properties for $141M.</p>]]></description>
 <content:encoded><![CDATA[<p>The struggling university has listed the "Quad at Doble" and has already sold 29 properties for $141M.</p>]]></content:encoded>
-</item>
-<item>
-<title>BepiColombo enters orbit around Mercury after eight-year journey</title>
-<link>https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury</link>
-<guid isPermaLink="false">alert-2026-11-21::https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury</guid>
-<pubDate>Sat, 21 Nov 2026 14:49:50 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>ESA confirmed the ESA/JAXA spacecraft completed its orbit-insertion burn on Nov 21, entering an initial ~590 x 11,640 km orbit; only the second mission ever to orbit Mercury. The two orbiters separate Dec 9-10, with ESA's MPO reaching its science orbit in March 2027.</p>]]></description>
-<content:encoded><![CDATA[<p>ESA confirmed the ESA/JAXA spacecraft completed its orbit-insertion burn on Nov 21, entering an initial ~590 x 11,640 km orbit; only the second mission ever to orbit Mercury. The two orbiters separate Dec 9-10, with ESA's MPO reaching its science orbit in March 2027.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
