@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 16:55:34 -0500</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 20:51:44 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AI finds a theoretical crack in post-quantum encryption</title>
+<link>https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596</link>
+<guid isPermaLink="false">alert-2026-11-30::https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596</guid>
+<pubDate>Mon, 30 Nov 2026 20:51:44 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>Anthropic says unreleased Claude models found a quasi-polynomial quantum attack on the structured lattices behind NIST's ML-KEM and ML-DSA standards. Experts say it is not practical at the standards' real sizes, but it dents long-term confidence in them.</p>]]></description>
+<content:encoded><![CDATA[<p>Anthropic says unreleased Claude models found a quasi-polynomial quantum attack on the structured lattices behind NIST's ML-KEM and ML-DSA standards. Experts say it is not practical at the standards' real sizes, but it dents long-term confidence in them.</p>]]></content:encoded>
+</item>
 <item>
 <title>SpaceX cut from software track of Golden Dome space-interceptor contest</title>
 <link>https://www.streetinsider.com/Reuters/SpaceX%2C+others+cut+from+Golden+Dome+software+contracts%2C+Bloomberg+News+reports/27415269.html</link>
@@ -5883,15 +5892,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>Gibbs Gas &amp; Auto is undercutting the $3.89 Massachusetts average to "help our neighbors" before Thanksgiving.</p>]]></description>
 <content:encoded><![CDATA[<p>Gibbs Gas &amp; Auto is undercutting the $3.89 Massachusetts average to "help our neighbors" before Thanksgiving.</p>]]></content:encoded>
-</item>
-<item>
-<title>Bay State clout in the new Congress</title>
-<link>https://www.wbur.org/news/2026/11/20/blue-wave-clark-pressley-warren-banking-house</link>
-<guid isPermaLink="false">brief-2026-11-21::https://www.wbur.org/news/2026/11/20/blue-wave-clark-pressley-warren-banking-house</guid>
-<pubDate>Sat, 21 Nov 2026 06:45:00 -0500</pubDate>
-<category>Local news</category>
-<description><![CDATA[<p>Katherine Clark is set to be the first woman House majority leader, and Elizabeth Warren is poised for a long-coveted Senate committee chair.</p>]]></description>
-<content:encoded><![CDATA[<p>Katherine Clark is set to be the first woman House majority leader, and Elizabeth Warren is poised for a long-coveted Senate committee chair.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
