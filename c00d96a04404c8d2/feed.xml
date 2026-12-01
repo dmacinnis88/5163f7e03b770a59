@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 10:50:32 -0500</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 11:47:05 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Schumer beats Van Hollen 38-12 to remain Senate Democratic leader</title>
+<link>https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4</link>
+<guid isPermaLink="false">alert-2026-12-01::https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4</guid>
+<pubDate>Tue, 01 Dec 2026 11:47:05 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>In a closed-door secret ballot, Senate Democrats reelected Chuck Schumer as majority leader for the next Congress, 38-12 according to people familiar with the count. They rejected Chris Van Hollen's insurgent challenge, which progressive groups backed.</p>]]></description>
+<content:encoded><![CDATA[<p>In a closed-door secret ballot, Senate Democrats reelected Chuck Schumer as majority leader for the next Congress, 38-12 according to people familiar with the count. They rejected Chris Van Hollen's insurgent challenge, which progressive groups backed.</p>]]></content:encoded>
+</item>
 <item>
 <title>Nvidia and SpaceX unveil Kyber Galaxy, an orbital AI computer for Starmind satellites</title>
 <link>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</link>
@@ -5897,15 +5906,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>Initiative 87 would again phase out the tipped wage, this time with a $25 minimum wage. Reason argues the last two attempts hurt restaurants.</p>]]></description>
 <content:encoded><![CDATA[<p>Initiative 87 would again phase out the tipped wage, this time with a $25 minimum wage. Reason argues the last two attempts hurt restaurants.</p>]]></content:encoded>
-</item>
-<item>
-<title>Woods Hole ferry terminal security scare (paywall)</title>
-<link>https://www.bostonglobe.com/2026/11/21/metro/steamship-authority-woods-hole-police-investigation/</link>
-<guid isPermaLink="false">brief-2026-11-22::https://www.bostonglobe.com/2026/11/21/metro/steamship-authority-woods-hole-police-investigation/</guid>
-<pubDate>Sun, 22 Nov 2026 06:45:01 -0500</pubDate>
-<category>Local news</category>
-<description><![CDATA[<p>A "security threat" Saturday drew dozens of officers with K-9s and delayed Martha's Vineyard ferries. Police said there was no active threat and cleared the scene by 9:30 PM.</p>]]></description>
-<content:encoded><![CDATA[<p>A "security threat" Saturday drew dozens of officers with K-9s and delayed Martha's Vineyard ferries. Police said there was no active threat and cleared the scene by 9:30 PM.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
