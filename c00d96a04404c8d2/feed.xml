@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 06:56:59 -0500</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:52:47 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>China-linked hackers used AI to breach CIA, FBI networks, NYT reports</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports</link>
+<guid isPermaLink="false">alert-2026-12-05::https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports</guid>
+<pubDate>Sat, 05 Dec 2026 08:52:47 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>US officials told The New York Times they're increasingly confident people tied to China carried out recent intrusions into federal systems, including CIA and FBI networks, aided by the open-source AI hacking platform Artex.</p>]]></description>
+<content:encoded><![CDATA[<p>US officials told The New York Times they're increasingly confident people tied to China carried out recent intrusions into federal systems, including CIA and FBI networks, aided by the open-source AI hacking platform Artex.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Saturday, Dec 5</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5855,17 +5864,6 @@
 <category>US politics</category>
 <description><![CDATA[<p>A Fulton County judge paused her own order, hours before the deadline, that would have made the county hand digital copies of its 2020 election records to Georgia's Trump-allied State Election Board while the county appeals.</p>]]></description>
 <content:encoded><![CDATA[<p>A Fulton County judge paused her own order, hours before the deadline, that would have made the county hand digital copies of its 2020 election records to Georgia's Trump-allied State Election Board while the county appeals.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Senate Democratic leader race</title>
-<link>https://www.npr.org/2026/11/25/g-s1-155518/senate-democrats-freshman-leadership-schumer-van-hollen</link>
-<guid isPermaLink="false">brief-2026-11-26::https://www.npr.org/2026/11/25/g-s1-155518/senate-democrats-freshman-leadership-schumer-van-hollen</guid>
-<pubDate>Thu, 26 Nov 2026 06:45:58 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Maine Sen.-elect Troy Jackson endorsed Chris Van Hollen over Chuck Schumer as both camps released supporter tallies. Six 2024-class senators, including Slotkin, Gallego, Schiff and Andy Kim, want a freshman seat in leadership.</p>
-<p>Also: <a href="https://www.washingtonpost.com/politics/2026/11/25/maine-sen-elect-troy-jackson-endorses-chris-van-hollen-senate-leader/">Washington Post</a> (paywall)</p>]]></description>
-<content:encoded><![CDATA[<p>Maine Sen.-elect Troy Jackson endorsed Chris Van Hollen over Chuck Schumer as both camps released supporter tallies. Six 2024-class senators, including Slotkin, Gallego, Schiff and Andy Kim, want a freshman seat in leadership.</p>
-<p>Also: <a href="https://www.washingtonpost.com/politics/2026/11/25/maine-sen-elect-troy-jackson-endorses-chris-van-hollen-senate-leader/">Washington Post</a> (paywall)</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
