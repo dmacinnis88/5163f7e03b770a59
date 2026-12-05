@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 08:52:47 -0500</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 15:46:01 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Fort Hood shooter Nidal Hasan executed by firing squad</title>
+<link>https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487</link>
+<guid isPermaLink="false">alert-2026-12-05::https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487</guid>
+<pubDate>Sat, 05 Dec 2026 15:46:01 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>The Army executed Hasan Saturday at Fort Hood, where he killed 13 in 2009 — the first military execution since 1961 and the first US firing-squad execution by the military since 1945.</p>]]></description>
+<content:encoded><![CDATA[<p>The Army executed Hasan Saturday at Fort Hood, where he killed 13 in 2009 — the first military execution since 1961 and the first US firing-squad execution by the military since 1945.</p>]]></content:encoded>
+</item>
 <item>
 <title>China-linked hackers used AI to breach CIA, FBI networks, NYT reports</title>
 <link>https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports</link>
@@ -5855,15 +5864,6 @@
 <category>US politics</category>
 <description><![CDATA[<p>Judge Christopher Cooper ruled that "the President cannot carve out new exceptions to birthright citizenship." His 67-page decision blocks Trump's August order, which targeted children of suspected terrorists or gang members and children born through surrogacy to foreign parents. Fox notes Trump has called Cooper an "anti-Trump Hater."</p>]]></description>
 <content:encoded><![CDATA[<p>Judge Christopher Cooper ruled that "the President cannot carve out new exceptions to birthright citizenship." His 67-page decision blocks Trump's August order, which targeted children of suspected terrorists or gang members and children born through surrogacy to foreign parents. Fox notes Trump has called Cooper an "anti-Trump Hater."</p>]]></content:encoded>
-</item>
-<item>
-<title>Fulton&#x27;s 2020 ballots stay put for now</title>
-<link>https://www.nbcnews.com/politics/elections/judge-halts-order-fulton-county-copies-2020-ballots-georgia-election-rcna611353</link>
-<guid isPermaLink="false">brief-2026-11-26::https://www.nbcnews.com/politics/elections/judge-halts-order-fulton-county-copies-2020-ballots-georgia-election-rcna611353</guid>
-<pubDate>Thu, 26 Nov 2026 06:45:59 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>A Fulton County judge paused her own order, hours before the deadline, that would have made the county hand digital copies of its 2020 election records to Georgia's Trump-allied State Election Board while the county appeals.</p>]]></description>
-<content:encoded><![CDATA[<p>A Fulton County judge paused her own order, hours before the deadline, that would have made the county hand digital copies of its 2020 election records to Georgia's Trump-allied State Election Board while the county appeals.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
