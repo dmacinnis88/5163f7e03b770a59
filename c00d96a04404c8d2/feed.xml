@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 07:47:00 -0500</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:55:39 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Golden Globe nominations: The Odyssey leads with nine</title>
+<link>https://www.cbsnews.com/news/2027-golden-globe-nominees-revealed-see-the-list/</link>
+<guid isPermaLink="false">alert-2026-12-07::https://www.cbsnews.com/news/2027-golden-globe-nominees-revealed-see-the-list/</guid>
+<pubDate>Mon, 07 Dec 2026 08:55:39 -0500</pubDate>
+<category>Entertainment</category>
+<description><![CDATA[<p>Nolan's The Odyssey leads the 2027 Golden Globe nominations with nine, including best drama and director. Robert Pattinson is nominated for Primetime, and Dune: Part Three's nomination is for Hans Zimmer's score.</p>]]></description>
+<content:encoded><![CDATA[<p>Nolan's The Odyssey leads the 2027 Golden Globe nominations with nine, including best drama and director. Robert Pattinson is nominated for Primetime, and Dune: Part Three's nomination is for Hans Zimmer's score.</p>]]></content:encoded>
+</item>
 <item>
 <title>Tesla and SpaceX call off merger talks</title>
 <link>https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428</link>
@@ -5849,15 +5858,6 @@
 <category>Space</category>
 <description><![CDATA[<p>Falcon 9 launches from Vandenberg's SLC-4E in a four-hour window opening at 8:39 PM PT (11:39 PM ET), with a backup Sunday. The booster is flying for the 27th time.</p>]]></description>
 <content:encoded><![CDATA[<p>Falcon 9 launches from Vandenberg's SLC-4E in a four-hour window opening at 8:39 PM PT (11:39 PM ET), with a backup Sunday. The booster is flying for the 27th time.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: BepiColombo workaround (paywall)</title>
-<link>https://spacenews.com/engineers-develop-workaround-for-bepicolombo-software-issue/</link>
-<guid isPermaLink="false">brief-2026-11-28::https://spacenews.com/engineers-develop-workaround-for-bepicolombo-software-issue/</guid>
-<pubDate>Sat, 28 Nov 2026 06:45:26 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>Mission managers have a fix for the software fault that cut short the Mercury orbit-insertion burn, but they say less margin is left for future problems.</p>]]></description>
-<content:encoded><![CDATA[<p>Mission managers have a fix for the software fault that cut short the Mercury orbit-insertion burn, but they say less margin is left for future problems.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
