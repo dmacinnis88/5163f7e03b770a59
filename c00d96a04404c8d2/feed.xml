@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 11:53:35 -0500</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 15:50:05 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>NASA releases Roman Space Telescope&#x27;s first images</title>
+<link>https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</link>
+<guid isPermaLink="false">alert-2026-12-07::https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/</guid>
+<pubDate>Mon, 07 Dec 2026 15:50:05 -0500</pubDate>
+<category>Space</category>
+<description><![CDATA[<p>NASA unveiled Roman's first seven images, including a billion-pixel Carina Nebula mosaic made in 9 hours and the Milky Way's core; the largest image tops 10 billion pixels.</p>]]></description>
+<content:encoded><![CDATA[<p>NASA unveiled Roman's first seven images, including a billion-pixel Carina Nebula mosaic made in 9 hours and the Milky Way's core; the largest image tops 10 billion pixels.</p>]]></content:encoded>
+</item>
 <item>
 <title>The New York Times is buying Letterboxd for $330 million</title>
 <link>https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition</link>
@@ -5847,17 +5856,6 @@
 <category>Space</category>
 <description><![CDATA[<p>The service is preparing to reopen its commercial satellite-services vehicle to new bidders to broaden competition in a market SpaceX dominates.</p>]]></description>
 <content:encoded><![CDATA[<p>The service is preparing to reopen its commercial satellite-services vehicle to new bidders to broaden competition in a market SpaceX dominates.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Cygnus on track for Sunday</title>
-<link>https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/</link>
-<guid isPermaLink="false">brief-2026-11-28::https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/</guid>
-<pubDate>Sat, 28 Nov 2026 06:45:28 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>The ISS mission team polled go for NG-25. Falcon 9 rolls out today for a 10:47 AM ET Sunday launch from SLC-40, with a 60% chance of favorable weather and a Monday 10:24 AM backup. Among its roughly 11,000 pounds of cargo is Ohalo III, a prototype crop-growth chamber for future Moon and Mars habitats.</p>
-<p>Also: <a href="https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/">NASA Science</a></p>]]></description>
-<content:encoded><![CDATA[<p>The ISS mission team polled go for NG-25. Falcon 9 rolls out today for a 10:47 AM ET Sunday launch from SLC-40, with a 60% chance of favorable weather and a Monday 10:24 AM backup. Among its roughly 11,000 pounds of cargo is Ohalo III, a prototype crop-growth chamber for future Moon and Mars habitats.</p>
-<p>Also: <a href="https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/">NASA Science</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
