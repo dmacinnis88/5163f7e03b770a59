@@ -5,8 +5,26 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 06:51:51 -0500</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 08:46:32 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>New York Times sues SpaceX over Grok copyright infringement</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</link>
+<guid isPermaLink="false">alert-2026-12-08::https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</guid>
+<pubDate>Tue, 08 Dec 2026 08:46:32 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>The Times sued SpaceX Super Intelligence in San Francisco federal court, seeking billions and alleging Grok was trained on millions of its articles without permission or payment.</p>]]></description>
+<content:encoded><![CDATA[<p>The Times sued SpaceX Super Intelligence in San Francisco federal court, seeking billions and alleging Grok was trained on millions of its articles without permission or payment.</p>]]></content:encoded>
+</item>
+<item>
+<title>Ocasio-Cortez launches 2028 Senate bid for Schumer&#x27;s seat</title>
+<link>https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c</link>
+<guid isPermaLink="false">alert-2026-12-08::https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c</guid>
+<pubDate>Tue, 08 Dec 2026 08:46:31 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>Rep. Alexandria Ocasio-Cortez announced she will run in 2028 to succeed retiring Senate Democratic leader Chuck Schumer, passing on a presidential run.</p>]]></description>
+<content:encoded><![CDATA[<p>Rep. Alexandria Ocasio-Cortez announced she will run in 2028 to succeed retiring Senate Democratic leader Chuck Schumer, passing on a presidential run.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Tuesday, Dec 8</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5824,24 +5842,6 @@
 <category>Space</category>
 <description><![CDATA[<p>SpaceX called off Saturday night's Vandenberg launch for the Space Force data network without giving a reason, and it is now targeting Sunday.</p>]]></description>
 <content:encoded><![CDATA[<p>SpaceX called off Saturday night's Vandenberg launch for the Space Force data network without giving a reason, and it is now targeting Sunday.</p>]]></content:encoded>
-</item>
-<item>
-<title>Europe&#x27;s astronaut decision</title>
-<link>https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa</link>
-<guid isPermaLink="false">brief-2026-11-29::https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa</guid>
-<pubDate>Sun, 29 Nov 2026 06:45:19 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>Ministers meet in Rome on Dec. 15 to decide whether to launch a €10 billion human spaceflight program, which would end Europe's reliance on the US to put astronauts in space.</p>]]></description>
-<content:encoded><![CDATA[<p>Ministers meet in Rome on Dec. 15 to decide whether to launch a €10 billion human spaceflight program, which would end Europe's reliance on the US to put astronauts in space.</p>]]></content:encoded>
-</item>
-<item>
-<title>The race for JPL (paywall)</title>
-<link>https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on</link>
-<guid isPermaLink="false">brief-2026-11-29::https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on</guid>
-<pubDate>Sun, 29 Nov 2026 06:45:18 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>More than two dozen companies and universities, including UC, Texas A&amp;M and USC, met NASA at JPL to discuss managing the lab, which Caltech has run alone for 90 years.</p>]]></description>
-<content:encoded><![CDATA[<p>More than two dozen companies and universities, including UC, Texas A&amp;M and USC, met NASA at JPL to discuss managing the lab, which Caltech has run alone for 90 years.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
