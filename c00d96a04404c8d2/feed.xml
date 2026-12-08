@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 08:46:32 -0500</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:46:07 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Frank Miller, creator of Sin City and The Dark Knight Returns, dies at 69</title>
+<link>https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522</link>
+<guid isPermaLink="false">alert-2026-12-08::https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522</guid>
+<pubDate>Tue, 08 Dec 2026 12:46:06 -0500</pubDate>
+<category>Entertainment</category>
+<description><![CDATA[<p>The comics writer-artist behind Batman: The Dark Knight Returns, Sin City and 300, and the 1980s Daredevil revival, died Sunday in New York, his family announced Tuesday. They attributed his death to atherosclerotic cardiovascular disease.</p>]]></description>
+<content:encoded><![CDATA[<p>The comics writer-artist behind Batman: The Dark Knight Returns, Sin City and 300, and the 1980s Daredevil revival, died Sunday in New York, his family announced Tuesday. They attributed his death to atherosclerotic cardiovascular disease.</p>]]></content:encoded>
+</item>
 <item>
 <title>New York Times sues SpaceX over Grok copyright infringement</title>
 <link>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</link>
@@ -5833,15 +5842,6 @@
 <p>Also: <a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25">Space.com</a></p>]]></description>
 <content:encoded><![CDATA[<p>Falcon 9 and Cygnus XL are on the pad at SLC-40 for a 10:47 AM ET liftoff carrying about 11,000 pounds to the ISS. The weather is now 75% favorable, and the backup is Monday at 10:24 AM.</p>
 <p>Also: <a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25">Space.com</a></p>]]></content:encoded>
-</item>
-<item>
-<title>Update: USSF-380 scrubbed</title>
-<link>https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/</link>
-<guid isPermaLink="false">brief-2026-11-29::https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/</guid>
-<pubDate>Sun, 29 Nov 2026 06:45:20 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>SpaceX called off Saturday night's Vandenberg launch for the Space Force data network without giving a reason, and it is now targeting Sunday.</p>]]></description>
-<content:encoded><![CDATA[<p>SpaceX called off Saturday night's Vandenberg launch for the Space Force data network without giving a reason, and it is now targeting Sunday.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
