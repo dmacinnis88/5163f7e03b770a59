@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 07:01:53 -0500</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 14:48:31 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Fed raises rates despite Trump pressure, signals two more hikes in 2027</title>
+<link>https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation</link>
+<guid isPermaLink="false">alert-2026-12-09::https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation</guid>
+<pubDate>Wed, 09 Dec 2026 14:48:31 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>The FOMC voted unanimously to raise its benchmark rate a quarter point to 4-4.25%, its second hike this year, and officials now project at least two more quarter-point hikes in 2027 as inflation runs hot, despite Trump's push for cuts.</p>]]></description>
+<content:encoded><![CDATA[<p>The FOMC voted unanimously to raise its benchmark rate a quarter point to 4-4.25%, its second hike this year, and officials now project at least two more quarter-point hikes in 2027 as inflation runs hot, despite Trump's push for cuts.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Wednesday, Dec 9</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5837,15 +5846,6 @@
 <p>Also: <a href="https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html">New York Times</a> (paywall)</p>]]></description>
 <content:encoded><![CDATA[<p>Under US pressure, Israel's security cabinet approved an initial deployment of the International Stabilization Force. Trump meets Board of Peace officials, including Jared Kushner and Tony Blair, today.</p>
 <p>Also: <a href="https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html">New York Times</a> (paywall)</p>]]></content:encoded>
-</item>
-<item>
-<title>Iran threatens an economic war</title>
-<link>https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/</link>
-<guid isPermaLink="false">brief-2026-11-30::https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/</guid>
-<pubDate>Mon, 30 Nov 2026 06:45:37 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Mohsen Rezaei, who heads Iran's Supreme National Security Council, told CNN that Iran would inflict the "greatest economic crisis of the century" if the US restarts the war. CENTCOM says it destroyed an Iranian drone boat laying mines in the Strait of Hormuz.</p>]]></description>
-<content:encoded><![CDATA[<p>Mohsen Rezaei, who heads Iran's Supreme National Security Council, told CNN that Iran would inflict the "greatest economic crisis of the century" if the US restarts the war. CENTCOM says it destroyed an Iranian drone boat laying mines in the Strait of Hormuz.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
