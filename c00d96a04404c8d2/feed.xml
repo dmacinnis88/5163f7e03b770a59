@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 10 Dec 2026 10:45:47 -0500</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 12:51:30 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>New from SpaceX: Sharing the sky — Starship, airspace, and the free &#x27;Cleared&#x27; launch-data tool for airlines</title>
+<link>https://www.spacex.com/updates</link>
+<guid isPermaLink="false">alert-2026-12-10::https://www.spacex.com/updates</guid>
+<pubDate>Thu, 10 Dec 2026 12:51:30 -0500</pubDate>
+<category>Space</category>
+<description><![CDATA[<p>SpaceX's Dec 10 update says Starship airspace closures will shrink as it moves into operations (FAA reopened Flight 15 airspace within 11 minutes) and touts Cleared, a free real-time launch/airspace data service already used by most major U.S. airlines.</p>]]></description>
+<content:encoded><![CDATA[<p>SpaceX's Dec 10 update says Starship airspace closures will shrink as it moves into operations (FAA reopened Flight 15 airspace within 11 minutes) and touts Cleared, a free real-time launch/airspace data service already used by most major U.S. airlines.</p>]]></content:encoded>
+</item>
 <item>
 <title>Dow drops more than 1,000 points on rate and AI-spending worries</title>
 <link>https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html</link>
@@ -5837,15 +5846,6 @@
 <category>US politics</category>
 <description><![CDATA[<p>Envoy Steve Witkoff, joined by Jared Kushner, briefs Senate Foreign Relations on Ukraine today. Ranking Democrat Jeanne Shaheen says a closed-door session "falls woefully short."</p>]]></description>
 <content:encoded><![CDATA[<p>Envoy Steve Witkoff, joined by Jared Kushner, briefs Senate Foreign Relations on Ukraine today. Ranking Democrat Jeanne Shaheen says a closed-door session "falls woefully short."</p>]]></content:encoded>
-</item>
-<item>
-<title>Supreme Court, a plane for a six-pack</title>
-<link>https://www.bostonglobe.com/2026/12/01/nation/supreme-court-review-seizure-alaska-bush-pilots-airplane/</link>
-<guid isPermaLink="false">brief-2026-12-01::https://www.bostonglobe.com/2026/12/01/nation/supreme-court-review-seizure-alaska-bush-pilots-airplane/</guid>
-<pubDate>Tue, 01 Dec 2026 06:45:51 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Justices hear 83-year-old Alaska bush pilot Kenneth Jouppi's claim that seizing his $95,000 plane over one passenger's beer for a dry village is an excessive fine. The Trump administration backs Alaska.</p>]]></description>
-<content:encoded><![CDATA[<p>Justices hear 83-year-old Alaska bush pilot Kenneth Jouppi's claim that seizing his $95,000 plane over one passenger's beer for a dry village is an excessive fine. The Trump administration backs Alaska.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
