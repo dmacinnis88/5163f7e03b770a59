@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 10 Dec 2026 08:48:28 -0500</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 10:45:47 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dow drops more than 1,000 points on rate and AI-spending worries</title>
+<link>https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html</link>
+<guid isPermaLink="false">alert-2026-12-10::https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html</guid>
+<pubDate>Thu, 10 Dec 2026 10:45:47 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>The Dow was down about 1,059 points (2%) mid-morning, with the S&amp;P 500 down 1.6% and the Nasdaq down 1.5%, a day after the Fed's hike and as November CPI held at 3.7% a year. Broadcom rose 7% on earnings.</p>]]></description>
+<content:encoded><![CDATA[<p>The Dow was down about 1,059 points (2%) mid-morning, with the S&amp;P 500 down 1.6% and the Nasdaq down 1.5%, a day after the Fed's hike and as November CPI held at 3.7% a year. Broadcom rose 7% on earnings.</p>]]></content:encoded>
+</item>
 <item>
 <title>ShinyHunters&#x27; FBI hack hit more than 100,000 people, including judges and White House staff, Raskin says</title>
 <link>https://www.usatoday.com/story/news/crime/2026/12/10/shinyhunters-fbi-hack-hit-judges-white-house-staff/93171648007/</link>
@@ -5837,15 +5846,6 @@
 <category>US politics</category>
 <description><![CDATA[<p>Justices hear 83-year-old Alaska bush pilot Kenneth Jouppi's claim that seizing his $95,000 plane over one passenger's beer for a dry village is an excessive fine. The Trump administration backs Alaska.</p>]]></description>
 <content:encoded><![CDATA[<p>Justices hear 83-year-old Alaska bush pilot Kenneth Jouppi's claim that seizing his $95,000 plane over one passenger's beer for a dry village is an excessive fine. The Trump administration backs Alaska.</p>]]></content:encoded>
-</item>
-<item>
-<title>Supreme Court, AR-15 bans Wednesday</title>
-<link>https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/</link>
-<guid isPermaLink="false">brief-2026-12-01::https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/</guid>
-<pubDate>Tue, 01 Dec 2026 06:45:50 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The Court takes up whether Connecticut's 2013 ban on AR-15-style rifles, passed after Sandy Hook, violates the Second Amendment.</p>]]></description>
-<content:encoded><![CDATA[<p>The Court takes up whether Connecticut's 2013 ban on AR-15-style rifles, passed after Sandy Hook, violates the Second Amendment.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
