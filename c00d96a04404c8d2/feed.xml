@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 06:49:36 -0500</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:55:06 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>NYT: US tells Cuba&#x27;s leaders to accept exile in Turkey or risk a Venezuela-style operation</title>
+<link>https://qz.com/trump-administration-cuban-leaders-exile-turkey-121126</link>
+<guid isPermaLink="false">alert-2026-12-11::https://qz.com/trump-administration-cuban-leaders-exile-turkey-121126</guid>
+<pubDate>Fri, 11 Dec 2026 08:55:06 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>The Trump administration has offered at least three and possibly six senior Cuban officials, including President Díaz-Canel and Raúl Castro, exile in Turkey, warning of possible military action if they refuse, The New York Times reports, citing sources familiar with the talks.</p>]]></description>
+<content:encoded><![CDATA[<p>The Trump administration has offered at least three and possibly six senior Cuban officials, including President Díaz-Canel and Raúl Castro, exile in Turkey, warning of possible military action if they refuse, The New York Times reports, citing sources familiar with the talks.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Friday, Dec 11</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5883,15 +5892,6 @@
 <category>Foreign affairs and defense</category>
 <description><![CDATA[<p>Kemi Badenoch froze candidate selections, saying former MPs have an "unfair advantage." More than 2,000 new people have applied.</p>]]></description>
 <content:encoded><![CDATA[<p>Kemi Badenoch froze candidate selections, saying former MPs have an "unfair advantage." More than 2,000 new people have applied.</p>]]></content:encoded>
-</item>
-<item>
-<title>Spain, Gibraltar jitters</title>
-<link>https://www.politico.eu/article/spain-uk-relations-vox-party-gibraltar-sovereignty-claims/</link>
-<guid isPermaLink="false">brief-2026-12-02::https://www.politico.eu/article/spain-uk-relations-vox-party-gibraltar-sovereignty-claims/</guid>
-<pubDate>Wed, 02 Dec 2026 06:45:37 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Britain is watching Vox, which vows to "recover" the Rock. On Tuesday, PP and Vox voted against the EU-UK Gibraltar treaty.</p>]]></description>
-<content:encoded><![CDATA[<p>Britain is watching Vox, which vows to "recover" the Rock. On Tuesday, PP and Vox voted against the EU-UK Gibraltar treaty.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
