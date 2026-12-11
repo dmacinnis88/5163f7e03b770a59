@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:55:06 -0500</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 10:50:42 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Australia reels from a wave of cyberattacks on banks, retailers and government</title>
+<link>https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis</link>
+<guid isPermaLink="false">alert-2026-12-11::https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis</guid>
+<pubDate>Fri, 11 Dec 2026 10:50:42 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>Hacks on at least 20 Australian companies, including Woolworths, NAB, Australia Post and Bunnings, plus the federal attorney-general's department and Queensland's justice department, have exposed data on tens of millions of people in two weeks; the Australian Signals Directorate summoned major financial firms to an emergency briefing.</p>]]></description>
+<content:encoded><![CDATA[<p>Hacks on at least 20 Australian companies, including Woolworths, NAB, Australia Post and Bunnings, plus the federal attorney-general's department and Queensland's justice department, have exposed data on tens of millions of people in two weeks; the Australian Signals Directorate summoned major financial firms to an emergency briefing.</p>]]></content:encoded>
+</item>
 <item>
 <title>NYT: US tells Cuba&#x27;s leaders to accept exile in Turkey or risk a Venezuela-style operation</title>
 <link>https://qz.com/trump-administration-cuban-leaders-exile-turkey-121126</link>
@@ -5883,15 +5892,6 @@
 <p>Also: <a href="https://www.politico.eu/article/uk-civil-servants-advised-to-stockpile-7-days-of-food-in-private-meeting/">Politico Europe</a></p>]]></description>
 <content:encoded><![CDATA[<p>AI minister Kanishka Narayan said Britons should consider a second bank account at a different banking group in case of an outage or hack. Separately, Politico reports that some civil servants were privately told to stockpile seven days of food and water.</p>
 <p>Also: <a href="https://www.politico.eu/article/uk-civil-servants-advised-to-stockpile-7-days-of-food-in-private-meeting/">Politico Europe</a></p>]]></content:encoded>
-</item>
-<item>
-<title>UK, Tories pause selections</title>
-<link>https://www.bbc.com/news/articles/ck8dvyyvneplo</link>
-<guid isPermaLink="false">brief-2026-12-02::https://www.bbc.com/news/articles/ck8dvyyvneplo</guid>
-<pubDate>Wed, 02 Dec 2026 06:45:38 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Kemi Badenoch froze candidate selections, saying former MPs have an "unfair advantage." More than 2,000 new people have applied.</p>]]></description>
-<content:encoded><![CDATA[<p>Kemi Badenoch froze candidate selections, saying former MPs have an "unfair advantage." More than 2,000 new people have applied.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
