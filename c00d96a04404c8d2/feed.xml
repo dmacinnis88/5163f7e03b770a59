@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 10:50:42 -0500</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 11:55:45 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Kyiv car bomb kills a Ukrainian general and two officers</title>
+<link>https://www.bbc.co.uk/news/articles/cm782y0v445do</link>
+<guid isPermaLink="false">alert-2026-12-11::https://www.bbc.co.uk/news/articles/cm782y0v445do</guid>
+<pubDate>Fri, 11 Dec 2026 11:55:45 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Brig. Gen. Serhiy Sirchenko, a Hero of Ukraine and deputy commander of North Operational Command, was among four killed in a car bombing in central Kyiv. He is the first Ukrainian general killed since 2014. Separately, Russian strikes on a bus and a minibus in Zaporizhzhia killed 25.</p>]]></description>
+<content:encoded><![CDATA[<p>Brig. Gen. Serhiy Sirchenko, a Hero of Ukraine and deputy commander of North Operational Command, was among four killed in a car bombing in central Kyiv. He is the first Ukrainian general killed since 2014. Separately, Russian strikes on a bus and a minibus in Zaporizhzhia killed 25.</p>]]></content:encoded>
+</item>
 <item>
 <title>Australia reels from a wave of cyberattacks on banks, retailers and government</title>
 <link>https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis</link>
@@ -5881,17 +5890,6 @@
 <category>Foreign affairs and defense</category>
 <description><![CDATA[<p>Foreign Minister Jean-Noël Barrot called Le Pen's and Mélenchon's pledges to leave NATO's integrated command "reckless and dangerous."</p>]]></description>
 <content:encoded><![CDATA[<p>Foreign Minister Jean-Noël Barrot called Le Pen's and Mélenchon's pledges to leave NATO's integrated command "reckless and dangerous."</p>]]></content:encoded>
-</item>
-<item>
-<title>UK, cyber-resilience advice</title>
-<link>https://www.bbc.com/news/articles/c9j3k88vmek7o</link>
-<guid isPermaLink="false">brief-2026-12-02::https://www.bbc.com/news/articles/c9j3k88vmek7o</guid>
-<pubDate>Wed, 02 Dec 2026 06:45:39 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>AI minister Kanishka Narayan said Britons should consider a second bank account at a different banking group in case of an outage or hack. Separately, Politico reports that some civil servants were privately told to stockpile seven days of food and water.</p>
-<p>Also: <a href="https://www.politico.eu/article/uk-civil-servants-advised-to-stockpile-7-days-of-food-in-private-meeting/">Politico Europe</a></p>]]></description>
-<content:encoded><![CDATA[<p>AI minister Kanishka Narayan said Britons should consider a second bank account at a different banking group in case of an outage or hack. Separately, Politico reports that some civil servants were privately told to stockpile seven days of food and water.</p>
-<p>Also: <a href="https://www.politico.eu/article/uk-civil-servants-advised-to-stockpile-7-days-of-food-in-private-meeting/">Politico Europe</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
