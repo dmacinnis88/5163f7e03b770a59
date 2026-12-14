@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 14:52:42 -0500</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 16:55:06 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Judge tosses DOJ&#x27;s Comey leak case</title>
+<link>https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html</link>
+<guid isPermaLink="false">alert-2026-12-14::https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html</guid>
+<pubDate>Mon, 14 Dec 2026 16:55:06 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>Trump-appointed Judge Trevor McFadden dismissed the classified-leak charge against James Comey, ruling the DOJ couldn't use a criminal information to beat the five-year statute of limitations; Trump says DOJ will refile elsewhere. A separate threats case remains pending.</p>]]></description>
+<content:encoded><![CDATA[<p>Trump-appointed Judge Trevor McFadden dismissed the classified-leak charge against James Comey, ruling the DOJ couldn't use a criminal information to beat the five-year statute of limitations; Trump says DOJ will refile elsewhere. A separate threats case remains pending.</p>]]></content:encoded>
+</item>
 <item>
 <title>SpaceX officially targets Dec. 20 for Starship Flight 16</title>
 <link>https://x.com/SpaceX/status/2132551060375933140</link>
@@ -5885,15 +5894,6 @@
 <category>Foreign affairs and defense</category>
 <description><![CDATA[<p>A US F-16 on patrol went down over the Strait of Hormuz Friday; the pilot ejected and was picked up by a US drone boat. The Washington Post reports the Pentagon is treating it as a likely Iranian surface-to-air missile shoot-down.</p>]]></description>
 <content:encoded><![CDATA[<p>A US F-16 on patrol went down over the Strait of Hormuz Friday; the pilot ejected and was picked up by a US drone boat. The Washington Post reports the Pentagon is treating it as a likely Iranian surface-to-air missile shoot-down.</p>]]></content:encoded>
-</item>
-<item>
-<title>Bolton sentenced to 6 months in prison for mishandling classified information</title>
-<link>https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842</link>
-<guid isPermaLink="false">alert-2026-12-04::https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842</guid>
-<pubDate>Fri, 04 Dec 2026 15:50:42 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Former national security adviser John Bolton, 78, was sentenced Friday to six months in prison and a $2.25 million fine under the Espionage Act for putting classified information in diary entries he shared with relatives.</p>]]></description>
-<content:encoded><![CDATA[<p>Former national security adviser John Bolton, 78, was sentenced Friday to six months in prison and a $2.25 million fine under the Espionage Act for putting classified information in diary entries he shared with relatives.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
