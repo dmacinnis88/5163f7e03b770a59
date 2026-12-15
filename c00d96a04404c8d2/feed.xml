@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:48:10 -0500</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:48:03 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Minnesota charges Border Patrol agent with murder in Alex Pretti killing</title>
+<link>https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge</link>
+<guid isPermaLink="false">alert-2026-12-15::https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge</guid>
+<pubDate>Tue, 15 Dec 2026 15:48:03 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>Hennepin County charged Border Patrol agent Ochoa with two counts of second-degree murder in the shooting of ICU nurse Alex Pretti during Operation Metro Surge. He is not in custody; a judge issued a nationwide warrant with $1 million bail.</p>]]></description>
+<content:encoded><![CDATA[<p>Hennepin County charged Border Patrol agent Ochoa with two counts of second-degree murder in the shooting of ICU nurse Alex Pretti during Operation Metro Surge. He is not in custody; a judge issued a nationwide warrant with $1 million bail.</p>]]></content:encoded>
+</item>
 <item>
 <title>FDA approves the first multi-cancer blood test</title>
 <link>https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older</link>
@@ -5797,15 +5806,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>The Executive Council's lone Democrat, Karen Liot Hill, objected as Gov. Kelly Ayotte moves to fast-track nine judicial appointments after two Supreme Court departures.</p>]]></description>
 <content:encoded><![CDATA[<p>The Executive Council's lone Democrat, Karen Liot Hill, objected as Gov. Kelly Ayotte moves to fast-track nine judicial appointments after two Supreme Court departures.</p>]]></content:encoded>
-</item>
-<item>
-<title>Fort Hood shooter Nidal Hasan executed by firing squad</title>
-<link>https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487</link>
-<guid isPermaLink="false">alert-2026-12-05::https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487</guid>
-<pubDate>Sat, 05 Dec 2026 15:46:01 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The Army executed Hasan Saturday at Fort Hood, where he killed 13 in 2009 — the first military execution since 1961 and the first US firing-squad execution by the military since 1945.</p>]]></description>
-<content:encoded><![CDATA[<p>The Army executed Hasan Saturday at Fort Hood, where he killed 13 in 2009 — the first military execution since 1961 and the first US firing-squad execution by the military since 1945.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
