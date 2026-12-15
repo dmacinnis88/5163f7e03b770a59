@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 06:53:03 -0500</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:48:10 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>FDA approves the first multi-cancer blood test</title>
+<link>https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older</link>
+<guid isPermaLink="false">alert-2026-12-15::https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older</guid>
+<pubDate>Tue, 15 Dec 2026 12:48:10 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>The FDA approved Grail's Galleri, a single blood draw that screens adults 50 and older for signals from dozens of cancers, including pancreatic, ovarian and liver cancers that have no recommended screening test.</p>]]></description>
+<content:encoded><![CDATA[<p>The FDA approved Grail's Galleri, a single blood draw that screens adults 50 and older for signals from dozens of cancers, including pancreatic, ovarian and liver cancers that have no recommended screening test.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Tuesday, Dec 15</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5797,15 +5806,6 @@
 <category>US politics</category>
 <description><![CDATA[<p>The Army executed Hasan Saturday at Fort Hood, where he killed 13 in 2009 — the first military execution since 1961 and the first US firing-squad execution by the military since 1945.</p>]]></description>
 <content:encoded><![CDATA[<p>The Army executed Hasan Saturday at Fort Hood, where he killed 13 in 2009 — the first military execution since 1961 and the first US firing-squad execution by the military since 1945.</p>]]></content:encoded>
-</item>
-<item>
-<title>China-linked hackers used AI to breach CIA, FBI networks, NYT reports</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports</link>
-<guid isPermaLink="false">alert-2026-12-05::https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports</guid>
-<pubDate>Sat, 05 Dec 2026 08:52:47 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>US officials told The New York Times they're increasingly confident people tied to China carried out recent intrusions into federal systems, including CIA and FBI networks, aided by the open-source AI hacking platform Artex.</p>]]></description>
-<content:encoded><![CDATA[<p>US officials told The New York Times they're increasingly confident people tied to China carried out recent intrusions into federal systems, including CIA and FBI networks, aided by the open-source AI hacking platform Artex.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
