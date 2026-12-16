@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 14:48:03 -0500</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:50:55 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Superconductivity reached near water&#x27;s freezing point, under extreme pressure</title>
+<link>https://www.sciencenews.org/article/superconductor-zero-degrees-celsius</link>
+<guid isPermaLink="false">alert-2026-12-16::https://www.sciencenews.org/article/superconductor-zero-degrees-celsius</guid>
+<pubDate>Wed, 16 Dec 2026 18:50:55 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>Three independent teams report in Nature that a lanthanum-scandium-hydride compressed in a diamond anvil cell superconducts up to about 270 K (about -3 C), beating the old ~250 K record. It only works at pressures millions of times sea level, so there are no practical uses yet, but physicists call it a major proof of principle.</p>]]></description>
+<content:encoded><![CDATA[<p>Three independent teams report in Nature that a lanthanum-scandium-hydride compressed in a diamond anvil cell superconducts up to about 270 K (about -3 C), beating the old ~250 K record. It only works at pressures millions of times sea level, so there are no practical uses yet, but physicists call it a major proof of principle.</p>]]></content:encoded>
+</item>
 <item>
 <title>Google to pay record python3 /workspace/news-feed/publish.py --alert --title &quot;Google to pay record $1B to settle FTC children&#x27;s privacy charges over Gemini&quot; --url &quot;https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/&quot; --summary &quot;The FTC says Google turned Gemini and Gemini-powered search features on by default for kids under 13 without parental consent; the $1 billion penalty is the largest ever under the children&#x27;s privacy rule, and Google must let parents and schools switch kids to AI-free search.&quot; --category &quot;Science and technology&quot; &amp;&amp; echo &#x27;2026-12-16 — Alert 2:47 PM ET watch [Science and technology]: Google to pay record $1B FTC COPPA settlement over Gemini on by default for under-13s; must offer AI-free Search Web mode for parents/schools, delete kids data (FTC, Reuters, CBS, NYT). Seen, not alerted: state AG AI suit (logged), stolen Nvidia chips (logged), China says Trump pledged chips/Taiwan (Politico, older than window). No new spacex.com/updates post (newest Dec 10 Sharing the Sky); no @SpaceX/@elonmusk posts 18:42–19:47Z.&#x27; &gt;&gt; /workspace/news-log/covered.md &amp;&amp; tail -c 300 /workspace/news-log/covered.mdB to settle FTC children&#x27;s privacy charges over Gemini</title>
 <link>https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/</link>
@@ -5929,15 +5938,6 @@
 <category>Sports</category>
 <description><![CDATA[<p>Both play Tuesday at 7 PM. The Celtics face the Hawks in Atlanta in the NBA Cup semifinals, and the 17-10-1 Bruins visit Florida.</p>]]></description>
 <content:encoded><![CDATA[<p>Both play Tuesday at 7 PM. The Celtics face the Hawks in Atlanta in the NBA Cup semifinals, and the 17-10-1 Bruins visit Florida.</p>]]></content:encoded>
-</item>
-<item>
-<title>Revolution (paywall)</title>
-<link>https://www.bostonglobe.com/2026/12/06/sports/revolution-mls-playoffs-conference-final/</link>
-<guid isPermaLink="false">brief-2026-12-07::https://www.bostonglobe.com/2026/12/06/sports/revolution-mls-playoffs-conference-final/</guid>
-<pubDate>Mon, 07 Dec 2026 06:45:09 -0500</pubDate>
-<category>Sports</category>
-<description><![CDATA[<p>They host Charlotte in the MLS Eastern Conference final Saturday at 6:30 PM at Gillette.</p>]]></description>
-<content:encoded><![CDATA[<p>They host Charlotte in the MLS Eastern Conference final Saturday at 6:30 PM at Gillette.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
