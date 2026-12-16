@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:55:39 -0500</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 13:55:06 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Google unveils Gemini Titanium, a restricted-access cybersecurity frontier model</title>
+<link>https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/</link>
+<guid isPermaLink="false">alert-2026-12-16::https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/</guid>
+<pubDate>Wed, 16 Dec 2026 13:55:06 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>Google says the model beats Gemini 4 Neon on certain benchmarks and that testers found more than 100 zero-days in two days; access is limited to a new Fairwind Beacon tier for critical-infrastructure operators and allied governments.</p>]]></description>
+<content:encoded><![CDATA[<p>Google says the model beats Gemini 4 Neon on certain benchmarks and that testers found more than 100 zero-days in two days; access is limited to a new Fairwind Beacon tier for critical-infrastructure operators and allied governments.</p>]]></content:encoded>
+</item>
 <item>
 <title>Supreme Court takes up New Jersey&#x27;s ban on large-capacity magazines</title>
 <link>https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court</link>
@@ -5931,17 +5940,6 @@
 <p>Also: <a href="https://www.washingtonpost.com/sports/2026/12/06/jayden-daniels-ruled-out-commanders-game-against-titans-with-ankle-injury/">Washington Post</a> (paywall)</p>]]></description>
 <content:encoded><![CDATA[<p>Jayden Daniels left with a left ankle injury, his fifth absence since the start of 2025, and the Commanders fell 27-20 at Tennessee, giving the Titans only their second win, dropping to 5-6-1. He gets tests Monday.</p>
 <p>Also: <a href="https://www.washingtonpost.com/sports/2026/12/06/jayden-daniels-ruled-out-commanders-game-against-titans-with-ankle-injury/">Washington Post</a> (paywall)</p>]]></content:encoded>
-</item>
-<item>
-<title>Premier League</title>
-<link>https://www.espn.com/soccer/match/_/gameId/401879209/arsenal-tottenham-hotspur</link>
-<guid isPermaLink="false">brief-2026-12-07::https://www.espn.com/soccer/match/_/gameId/401879209/arsenal-tottenham-hotspur</guid>
-<pubDate>Mon, 07 Dec 2026 06:45:07 -0500</pubDate>
-<category>Sports</category>
-<description><![CDATA[<p>Gabriel's header earned Arsenal a 1-1 draw at Tottenham in the 200th north London derby, a day after Brentford held Manchester City 1-1.</p>
-<p>Also: <a href="https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches">Premier League</a></p>]]></description>
-<content:encoded><![CDATA[<p>Gabriel's header earned Arsenal a 1-1 draw at Tottenham in the 200th north London derby, a day after Brentford held Manchester City 1-1.</p>
-<p>Also: <a href="https://www.premierleague.com/en/news/4784751/key-talking-points-from-saturdays-premier-league-matches">Premier League</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
