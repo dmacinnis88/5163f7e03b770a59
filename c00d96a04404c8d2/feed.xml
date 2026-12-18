@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 06:47:06 -0500</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:53:59 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ESA investigating failed separation of BepiColombo sunshield at Mercury</title>
+<link>https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</link>
+<guid isPermaLink="false">alert-2026-12-18::https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</guid>
+<pubDate>Fri, 18 Dec 2026 10:53:59 -0500</pubDate>
+<category>Space</category>
+<description><![CDATA[<p>ESA says indirect observables show the MOSIF sunshield remains attached to the Mercury Planetary Orbiter despite initial telemetry indicating separation. The spacecraft is safe heading into eclipse season and solar conjunction, with an update expected by mid-January.</p>]]></description>
+<content:encoded><![CDATA[<p>ESA says indirect observables show the MOSIF sunshield remains attached to the Mercury Planetary Orbiter despite initial telemetry indicating separation. The spacecraft is safe heading into eclipse season and solar conjunction, with an update expected by mid-January.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Friday, Dec 18</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5963,15 +5972,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>Governors have until Jan. 1 to opt into the federal "Education Freedom Tax Credit," and Healey still won't say which way she's leaning.</p>]]></description>
 <content:encoded><![CDATA[<p>Governors have until Jan. 1 to opt into the federal "Education Freedom Tax Credit," and Healey still won't say which way she's leaning.</p>]]></content:encoded>
-</item>
-<item>
-<title>Newton&#x27;s affordable-housing fight (paywall)</title>
-<link>https://www.bostonglobe.com/2026/12/09/business/newton-affordable-housing/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.bostonglobe.com/2026/12/09/business/newton-affordable-housing/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:01 -0500</pubDate>
-<category>Local news</category>
-<description><![CDATA[<p>Residents who back affordable housing "in theory" are pushing back on a 70-unit project in West Newton Square, a familiar pattern in Massachusetts suburbs.</p>]]></description>
-<content:encoded><![CDATA[<p>Residents who back affordable housing "in theory" are pushing back on a 70-unit project in West Newton Square, a familiar pattern in Massachusetts suburbs.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
