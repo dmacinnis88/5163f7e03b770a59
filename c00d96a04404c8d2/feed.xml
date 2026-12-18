@@ -5,8 +5,26 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 10:53:59 -0500</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:51:43 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Google launches Gemini Helium, faster workhorse AI model replacing Hydrogen</title>
+<link>https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html</link>
+<guid isPermaLink="false">alert-2026-12-18::https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html</guid>
+<pubDate>Fri, 18 Dec 2026 11:51:43 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>Google rolled out Gemini Helium across its API, Gemini app, and Search, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1M-token context window. Google says the model uses over 40% fewer output tokens than Gemini Hydrogen, scores 55 on Artificial Analysis Intelligence Index v5.1 (up from 50), and cuts estimated coding costs by 20% to 30% in internal tests.</p>]]></description>
+<content:encoded><![CDATA[<p>Google rolled out Gemini Helium across its API, Gemini app, and Search, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1M-token context window. Google says the model uses over 40% fewer output tokens than Gemini Hydrogen, scores 55 on Artificial Analysis Intelligence Index v5.1 (up from 50), and cuts estimated coding costs by 20% to 30% in internal tests.</p>]]></content:encoded>
+</item>
+<item>
+<title>Congress passes first five-year farm bill since 2018, delaying SNAP cuts</title>
+<link>https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts</link>
+<guid isPermaLink="false">alert-2026-12-18::https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts</guid>
+<pubDate>Fri, 18 Dec 2026 11:51:43 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>The Senate voted 88-9 to pass a sweeping five-year farm bill after clearing the House 376-43 last week, sending it to President Trump's desk. The legislation delays planned federal SNAP cuts for two years and preempts certain state and local pesticide regulations.</p>]]></description>
+<content:encoded><![CDATA[<p>The Senate voted 88-9 to pass a sweeping five-year farm bill after clearing the House 376-43 last week, sending it to President Trump's desk. The legislation delays planned federal SNAP cuts for two years and preempts certain state and local pesticide regulations.</p>]]></content:encoded>
+</item>
 <item>
 <title>ESA investigating failed separation of BepiColombo sunshield at Mercury</title>
 <link>https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</link>
@@ -5952,26 +5970,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>Board Chairman Jeff McKay will step down when his term ends in December 2027. Dalia Palchik, Melanie Meren and Del. Mark Keam plan to run.</p>]]></description>
 <content:encoded><![CDATA[<p>Board Chairman Jeff McKay will step down when his term ends in December 2027. Dalia Palchik, Melanie Meren and Del. Mark Keam plan to run.</p>]]></content:encoded>
-</item>
-<item>
-<title>James Taylor&#x27;s Berkshires home burns</title>
-<link>https://www.nbcnews.com/news/us-news/james-taylors-massachusetts-home-burns-reports-rcna613544</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.nbcnews.com/news/us-news/james-taylors-massachusetts-home-burns-reports-rcna613544</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:03 -0500</pubDate>
-<category>Local news</category>
-<description><![CDATA[<p>A fire Monday night destroyed the singer's house in Lenox. He, his wife and their dogs weren't hurt.</p>
-<p>Also: <a href="https://www.bostonglobe.com/2026/12/08/metro/james-taylor-massachusetts-home-burns/">Boston Globe</a> (paywall)</p>]]></description>
-<content:encoded><![CDATA[<p>A fire Monday night destroyed the singer's house in Lenox. He, his wife and their dogs weren't hurt.</p>
-<p>Also: <a href="https://www.bostonglobe.com/2026/12/08/metro/james-taylor-massachusetts-home-burns/">Boston Globe</a> (paywall)</p>]]></content:encoded>
-</item>
-<item>
-<title>Healey&#x27;s scholarship tax credit call (paywall)</title>
-<link>https://www.bostonglobe.com/2026/12/09/newsletters/healey-scholarship-tax-credit-decision-the-scrum/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.bostonglobe.com/2026/12/09/newsletters/healey-scholarship-tax-credit-decision-the-scrum/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:02 -0500</pubDate>
-<category>Local news</category>
-<description><![CDATA[<p>Governors have until Jan. 1 to opt into the federal "Education Freedom Tax Credit," and Healey still won't say which way she's leaning.</p>]]></description>
-<content:encoded><![CDATA[<p>Governors have until Jan. 1 to opt into the federal "Education Freedom Tax Credit," and Healey still won't say which way she's leaning.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
