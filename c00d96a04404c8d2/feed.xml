@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 06:45:10 -0500</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:47:41 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Romania accuses Russia of drone attacks on three cargo ships in NATO waters</title>
+<link>https://www.bbc.com/news/articles/ck1wrwzzd1vxo</link>
+<guid isPermaLink="false">alert-2026-12-19::https://www.bbc.com/news/articles/ck1wrwzzd1vxo</guid>
+<pubDate>Sat, 19 Dec 2026 10:47:41 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Romanian President Nicușor Dan formally blamed Russia for Friday's three-wave drone strikes on three commercial ships in Romania's Black Sea waters, saying flight paths trace them to occupied Crimea. The Turkish captain of the most damaged vessel is missing as Romania consults NATO allies and EU Council President António Costa condemned the attacks.</p>]]></description>
+<content:encoded><![CDATA[<p>Romanian President Nicușor Dan formally blamed Russia for Friday's three-wave drone strikes on three commercial ships in Romania's Black Sea waters, saying flight paths trace them to occupied Crimea. The Turkish captain of the most damaged vessel is missing as Romania consults NATO allies and EU Council President António Costa condemned the attacks.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Saturday, Dec 19</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5790,218 +5799,6 @@
 <category>US politics</category>
 <description><![CDATA[<p>The FOMC voted unanimously to raise its benchmark rate a quarter point to 4-4.25%, its second hike this year, and officials now project at least two more quarter-point hikes in 2027 as inflation runs hot, despite Trump's push for cuts.</p>]]></description>
 <content:encoded><![CDATA[<p>The FOMC voted unanimously to raise its benchmark rate a quarter point to 4-4.25%, its second hike this year, and officials now project at least two more quarter-point hikes in 2027 as inflation runs hot, despite Trump's push for cuts.</p>]]></content:encoded>
-</item>
-<item>
-<title>Weather: Wednesday, Dec 9</title>
-<link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
-<guid isPermaLink="false">brief-2026-12-09::https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</guid>
-<pubDate>Wed, 09 Dec 2026 06:46:04 -0500</pubDate>
-<category>Weather</category>
-<description><![CDATA[<ul>
-<li><strong>Washington, DC:</strong> Mostly sunny, high near 55, with a nearly calm north wind. Mostly cloudy tonight, low around 40. Thursday is partly sunny, near 55, and rain is likely Thursday night (70%). No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364">NWS</a></li>
-<li><strong>Boston, MA:</strong> Sunny, high near 51, then temperatures fall to around 45 in the afternoon. The west wind runs 6 to 12 mph, gusting to 24. Mostly clear tonight, low around 30. Thursday is partly sunny, near 47. No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=42.3601&amp;lon=-71.0589">NWS</a></li>
-<li><strong>Los Angeles, CA:</strong> Sunny, high near 74, with a light north-northeast wind. Clear tonight, low around 52. Thursday is sunny, near 76. No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=34.0522&amp;lon=-118.2437">NWS</a></li>
-<li><strong>Cape Canaveral, FL:</strong> Partly sunny, high near 80, with a light north-northwest wind and a 20% chance of showers after noon. Mostly cloudy tonight, low around 69, with a 30% chance of showers. Thursday brings a 50% chance of showers and a west-southwest wind gusting to 25 mph, then northwest gusts near 30 mph Thursday night. No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=28.3922&amp;lon=-80.6077">NWS</a></li>
-<li><strong>Boca Chica (Starbase), TX:</strong> Cloudy, with a 50% chance of showers before 2 PM. High near 68, falling to around 63 in the afternoon, with a gusty north wind of 7 to 21 mph. Mostly cloudy tonight, low around 55, with a north-northwest wind up to 17 mph. No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=25.9971&amp;lon=-97.1566">NWS</a></li>
-</ul>]]></description>
-<content:encoded><![CDATA[<ul>
-<li><strong>Washington, DC:</strong> Mostly sunny, high near 55, with a nearly calm north wind. Mostly cloudy tonight, low around 40. Thursday is partly sunny, near 55, and rain is likely Thursday night (70%). No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364">NWS</a></li>
-<li><strong>Boston, MA:</strong> Sunny, high near 51, then temperatures fall to around 45 in the afternoon. The west wind runs 6 to 12 mph, gusting to 24. Mostly clear tonight, low around 30. Thursday is partly sunny, near 47. No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=42.3601&amp;lon=-71.0589">NWS</a></li>
-<li><strong>Los Angeles, CA:</strong> Sunny, high near 74, with a light north-northeast wind. Clear tonight, low around 52. Thursday is sunny, near 76. No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=34.0522&amp;lon=-118.2437">NWS</a></li>
-<li><strong>Cape Canaveral, FL:</strong> Partly sunny, high near 80, with a light north-northwest wind and a 20% chance of showers after noon. Mostly cloudy tonight, low around 69, with a 30% chance of showers. Thursday brings a 50% chance of showers and a west-southwest wind gusting to 25 mph, then northwest gusts near 30 mph Thursday night. No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=28.3922&amp;lon=-80.6077">NWS</a></li>
-<li><strong>Boca Chica (Starbase), TX:</strong> Cloudy, with a 50% chance of showers before 2 PM. High near 68, falling to around 63 in the afternoon, with a gusty north wind of 7 to 21 mph. Mostly cloudy tonight, low around 55, with a north-northwest wind up to 17 mph. No alerts. <a href="https://forecast.weather.gov/MapClick.php?lat=25.9971&amp;lon=-97.1566">NWS</a></li>
-</ul>]]></content:encoded>
-</item>
-<item>
-<title>★ Why COP31 collapsed</title>
-<link>https://goodauthority.org/news/why-cop31-collapsed-and-what-happens-now/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://goodauthority.org/news/why-cop31-collapsed-and-what-happens-now/</guid>
-<pubDate>Wed, 09 Dec 2026 06:46:03 -0500</pubDate>
-<category>Worth reading</category>
-<description><![CDATA[<p>The Antalya climate summit ran nearly 50 hours into overtime and still ended with no deal. A political scientist explains how a bloc of oil and gas producers led by Saudi Arabia, with Russia alongside, blocked any line on moving away from fossil fuels, and what comes next.</p>]]></description>
-<content:encoded><![CDATA[<p>The Antalya climate summit ran nearly 50 hours into overtime and still ended with no deal. A political scientist explains how a bloc of oil and gas producers led by Saudi Arabia, with Russia alongside, blocked any line on moving away from fossil fuels, and what comes next.</p>]]></content:encoded>
-</item>
-<item>
-<title>★ The new MAD, &quot;mutually assured denial&quot; (paywall)</title>
-<link>https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl</guid>
-<pubDate>Wed, 09 Dec 2026 06:46:02 -0500</pubDate>
-<category>Worth reading</category>
-<description><![CDATA[<p>Michael Horowitz and Colin Kahl argue that cheap drones, commercial satellites and open-source AI now make defending easier than attacking. They cite Ukraine, the Houthis and Iran's survival. If the US and its allies adopt these tools at scale, they write, great-power war could become even less likely.</p>]]></description>
-<content:encoded><![CDATA[<p>Michael Horowitz and Colin Kahl argue that cheap drones, commercial satellites and open-source AI now make defending easier than attacking. They cite Ukraine, the Houthis and Iran's survival. If the US and its allies adopt these tools at scale, they write, great-power war could become even less likely.</p>]]></content:encoded>
-</item>
-<item>
-<title>★ &quot;Postwar Germany ended today&quot;</title>
-<link>https://www.persuasion.community/p/postwar-germany-ended-today</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.persuasion.community/p/postwar-germany-ended-today</guid>
-<pubDate>Wed, 09 Dec 2026 06:46:01 -0500</pubDate>
-<category>Worth reading</category>
-<description><![CDATA[<p>After the AfD took power in Saxony-Anhalt, Yascha Mounk argues that the immediate fallout is smaller than the headlines suggest, but that Germany must end decades of caution to halt the far right's rise.</p>]]></description>
-<content:encoded><![CDATA[<p>After the AfD took power in Saxony-Anhalt, Yascha Mounk argues that the immediate fallout is smaller than the headlines suggest, but that Germany must end decades of caution to halt the far right's rise.</p>]]></content:encoded>
-</item>
-<item>
-<title>★ When AI misleads the analysts</title>
-<link>https://theconversation.com/ai-might-be-skewing-intelligence-analysts-thinking-295942</link>
-<guid isPermaLink="false">brief-2026-12-09::https://theconversation.com/ai-might-be-skewing-intelligence-analysts-thinking-295942</guid>
-<pubDate>Wed, 09 Dec 2026 06:46:00 -0500</pubDate>
-<category>Worth reading</category>
-<description><![CDATA[<p>A national-security scholar starts with a chatbot-assisted military report that wrongly said a China-bound ship was carrying nuclear components for Iran, and nearly set off an interception, to ask how AI is shaping intelligence work.</p>]]></description>
-<content:encoded><![CDATA[<p>A national-security scholar starts with a chatbot-assisted military report that wrongly said a China-bound ship was carrying nuclear components for Iran, and nearly set off an interception, to ask how AI is shaping intelligence work.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Trump leans on the Fed before a likely hike</title>
-<link>https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:59 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Trump contacted Federal Reserve governors directly on Saturday evening to push for lower rates. The Fed is still widely expected to raise rates a quarter point at 2 PM today, its second hike in three months.</p>
-<p>Also: <a href="https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html">New York Times</a> (paywall) · <a href="https://www.washingtonpost.com/politics/2026/12/09/trump-berates-fed-governors-ahead-likely-interest-rate-hike/">Washington Post</a> (paywall)</p>]]></description>
-<content:encoded><![CDATA[<p>Trump contacted Federal Reserve governors directly on Saturday evening to push for lower rates. The Fed is still widely expected to raise rates a quarter point at 2 PM today, its second hike in three months.</p>
-<p>Also: <a href="https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html">New York Times</a> (paywall) · <a href="https://www.washingtonpost.com/politics/2026/12/09/trump-berates-fed-governors-ahead-likely-interest-rate-hike/">Washington Post</a> (paywall)</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: the Senate&#x27;s shutdown text is out</title>
-<link>https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:58 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Senate leaders released Tuesday night a short-term funding bill that also carries health care provisions. Senators are holding to a broader package and ignoring the House's attempt to jam them with its narrower bill. Senate Democrats say they're "very close" on language barring offensive operations against Iran. Funding runs out Friday.</p>
-<p>Also: <a href="https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/">The Hill</a></p>]]></description>
-<content:encoded><![CDATA[<p>Senate leaders released Tuesday night a short-term funding bill that also carries health care provisions. Senators are holding to a broader package and ignoring the House's attempt to jam them with its narrower bill. Senate Democrats say they're "very close" on language barring offensive operations against Iran. Funding runs out Friday.</p>
-<p>Also: <a href="https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/">The Hill</a></p>]]></content:encoded>
-</item>
-<item>
-<title>Final defense bill unveiled</title>
-<link>https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:57 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The 4,100-page NDAA keeps the Pentagon's $1.15 trillion topline. It requires a report on the Iran war's costs and keeps the "Department of War" name from becoming permanent, but it has no limits on Iran operations, which could threaten its usual bipartisan support. It also drops a Netanyahu-backed plan to merge the US and Israeli defense industries. Semafor reports that all three Senate AI chip export-control measures made it in, though senators released competing text late Tuesday.</p>
-<p>Also: <a href="https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill">Semafor</a> · <a href="https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/">Washington Post</a> (paywall)</p>]]></description>
-<content:encoded><![CDATA[<p>The 4,100-page NDAA keeps the Pentagon's $1.15 trillion topline. It requires a report on the Iran war's costs and keeps the "Department of War" name from becoming permanent, but it has no limits on Iran operations, which could threaten its usual bipartisan support. It also drops a Netanyahu-backed plan to merge the US and Israeli defense industries. Semafor reports that all three Senate AI chip export-control measures made it in, though senators released competing text late Tuesday.</p>
-<p>Also: <a href="https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill">Semafor</a> · <a href="https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/">Washington Post</a> (paywall)</p>]]></content:encoded>
-</item>
-<item>
-<title>Supreme Court weighs Arizona voter purges</title>
-<link>https://www.axios.com/2026/12/08/supreme-court-voter-roll-purges-citizenship-arizona</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.axios.com/2026/12/08/supreme-court-voter-roll-purges-citizenship-arizona</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:56 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The justices heard the RNC's bid, backed by the administration, to revive two Arizona laws. One requires citizenship documents, and the other allows mass roll purges in the weeks before federal elections. NPR says the court may be headed toward gutting another federal voting law. Fox highlights Justice Jackson's tense exchange with the RNC's lawyer, who called her reading of the law "absurd."</p>
-<p>Also: <a href="https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law">NPR</a> · <a href="https://www.foxnews.com/politics/jacksons-absurd-reading-voter-list-law-draws-fierce-pushback-from-rnc-lawyer">Fox News</a></p>]]></description>
-<content:encoded><![CDATA[<p>The justices heard the RNC's bid, backed by the administration, to revive two Arizona laws. One requires citizenship documents, and the other allows mass roll purges in the weeks before federal elections. NPR says the court may be headed toward gutting another federal voting law. Fox highlights Justice Jackson's tense exchange with the RNC's lawyer, who called her reading of the law "absurd."</p>
-<p>Also: <a href="https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law">NPR</a> · <a href="https://www.foxnews.com/politics/jacksons-absurd-reading-voter-list-law-draws-fierce-pushback-from-rnc-lawyer">Fox News</a></p>]]></content:encoded>
-</item>
-<item>
-<title>Update: the Saudi nuclear deal survives</title>
-<link>https://www.reuters.com/world/us/us-senate-blocks-bid-stop-trumps-saudi-nuclear-deal-2026-12-08/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.reuters.com/world/us/us-senate-blocks-bid-stop-trumps-saudi-nuclear-deal-2026-12-08/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:55 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The Senate's bid to block the civilian nuclear pact failed 49-50. Republicans Susan Collins, Rand Paul and John Kennedy voted with Democrats.</p>
-<p>Also: <a href="https://responsiblestatecraft.org/saudi-arabia-nuclear-deal-senate/">Responsible Statecraft</a></p>]]></description>
-<content:encoded><![CDATA[<p>The Senate's bid to block the civilian nuclear pact failed 49-50. Republicans Susan Collins, Rand Paul and John Kennedy voted with Democrats.</p>
-<p>Also: <a href="https://responsiblestatecraft.org/saudi-arabia-nuclear-deal-senate/">Responsible Statecraft</a></p>]]></content:encoded>
-</item>
-<item>
-<title>Update: a new Megaspeed indictment</title>
-<link>https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:54 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>A superseding indictment charges Shuwei Shao, head of a Chinese electronics company, with conspiring with Megaspeed to send servers with Nvidia chips to China. Megaspeed denies wrongdoing.</p>
-<p>Also: <a href="https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/">Washington Post</a> (paywall)</p>]]></description>
-<content:encoded><![CDATA[<p>A superseding indictment charges Shuwei Shao, head of a Chinese electronics company, with conspiring with Megaspeed to send servers with Nvidia chips to China. Megaspeed denies wrongdoing.</p>
-<p>Also: <a href="https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/">Washington Post</a> (paywall)</p>]]></content:encoded>
-</item>
-<item>
-<title>Steven Cheung is leaving</title>
-<link>https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.cbsnews.com/news/steven-cheung-leaving-trump-white-house/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:53 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Trump's combative communications director, with him since the 2016 campaign, will leave for the private sector in the new year.</p>
-<p>Also: <a href="https://www.foxnews.com/politics/steven-cheung-leave-white-house-private-sector-start-new-year">Fox News</a></p>]]></description>
-<content:encoded><![CDATA[<p>Trump's combative communications director, with him since the 2016 campaign, will leave for the private sector in the new year.</p>
-<p>Also: <a href="https://www.foxnews.com/politics/steven-cheung-leave-white-house-private-sector-start-new-year">Fox News</a></p>]]></content:encoded>
-</item>
-<item>
-<title>DOJ moves to wipe Navarro&#x27;s conviction</title>
-<link>https://www.politico.com/news/2026/12/08/peter-navarro-contempt-case-justice-department</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.politico.com/news/2026/12/08/peter-navarro-contempt-case-justice-department</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:52 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The department wants Peter Navarro's contempt-of-Congress conviction tossed, over his own objection, just as Democrats are about to regain subpoena power.</p>
-<p>Also: <a href="https://www.washingtonpost.com/national-security/2026/12/08/justice-dept-moves-wipe-peter-navarros-convictions-over-jan-6-subpoena/">Washington Post</a> (paywall)</p>]]></description>
-<content:encoded><![CDATA[<p>The department wants Peter Navarro's contempt-of-Congress conviction tossed, over his own objection, just as Democrats are about to regain subpoena power.</p>
-<p>Also: <a href="https://www.washingtonpost.com/national-security/2026/12/08/justice-dept-moves-wipe-peter-navarros-convictions-over-jan-6-subpoena/">Washington Post</a> (paywall)</p>]]></content:encoded>
-</item>
-<item>
-<title>EEOC ends workforce diversity reports</title>
-<link>https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:51 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>A 2-1 vote ended the 1966 rule requiring large employers to report their workers' race, ethnicity and sex. The lone Democratic commissioner warned it will hobble enforcement.</p>]]></description>
-<content:encoded><![CDATA[<p>A 2-1 vote ended the 1966 rule requiring large employers to report their workers' race, ethnicity and sex. The lone Democratic commissioner warned it will hobble enforcement.</p>]]></content:encoded>
-</item>
-<item>
-<title>GOP senators balk at TikTok money for DC projects</title>
-<link>https://thehill.com/homenews/senate/6267215-senator-republicans-tiktok-settlement-trump-projects/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://thehill.com/homenews/senate/6267215-senator-republicans-tiktok-settlement-trump-projects/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:50 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Several Senate Republicans object to spending $300 million from the Justice Department's TikTok settlement on Trump's Washington projects, including the planned triumphal arch.</p>]]></description>
-<content:encoded><![CDATA[<p>Several Senate Republicans object to spending $300 million from the Justice Department's TikTok settlement on Trump's Washington projects, including the planned triumphal arch.</p>]]></content:encoded>
-</item>
-<item>
-<title>House Democrats near committee term limits</title>
-<link>https://www.axios.com/2026/12/08/house-democrats-committee-term-limits-jeffries</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.axios.com/2026/12/08/house-democrats-committee-term-limits-jeffries</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:49 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Hakeem Jeffries now backs the proposal, which a senior Democrat says will "probably" pass easily. It would cap a generational revolt against older committee leaders.</p>]]></description>
-<content:encoded><![CDATA[<p>Hakeem Jeffries now backs the proposal, which a senior Democrat says will "probably" pass easily. It would cap a generational revolt against older committee leaders.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Houthis hit Riyadh&#x27;s Kingdom Tower</title>
-<link>https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:48 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>It's the second strike on a Riyadh landmark in under a week. Saudi officials say 13 people were hurt, six of them foreigners. The coalition says it intercepted two ballistic missiles, and it's unclear whether the 99-story tower was hit by debris or by another missile.</p>
-<p>Also: <a href="https://www.bbc.co.uk/news/articles/cr782q4gv2glo">BBC</a></p>]]></description>
-<content:encoded><![CDATA[<p>It's the second strike on a Riyadh landmark in under a week. Saudi officials say 13 people were hurt, six of them foreigners. The coalition says it intercepted two ballistic missiles, and it's unclear whether the 99-story tower was hit by debris or by another missile.</p>
-<p>Also: <a href="https://www.bbc.co.uk/news/articles/cr782q4gv2glo">BBC</a></p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Israel, Eisenkot nears a deal with the ultra-Orthodox</title>
-<link>https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:47 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>United Torah Judaism's seven seats would all but ensure Eisenkot can oust Netanyahu. The price is restoring a draft exemption for yeshiva students, and Chili Tropper resigned from the Knesset in protest. Lawmakers meet Thursday to vote on the new government.</p>
-<p>Also: <a href="https://www.bostonglobe.com/2026/12/08/world/eisenkot-said-reach-coalition-deal-with-key-ultra-orthodox-party/">Boston Globe</a> (paywall)</p>]]></description>
-<content:encoded><![CDATA[<p>United Torah Judaism's seven seats would all but ensure Eisenkot can oust Netanyahu. The price is restoring a draft exemption for yeshiva students, and Chili Tropper resigned from the Knesset in protest. Lawmakers meet Thursday to vote on the new government.</p>
-<p>Also: <a href="https://www.bostonglobe.com/2026/12/08/world/eisenkot-said-reach-coalition-deal-with-key-ultra-orthodox-party/">Boston Globe</a> (paywall)</p>]]></content:encoded>
-</item>
-<item>
-<title>Zelensky says Trump doesn&#x27;t want Ukraine to win</title>
-<link>https://www.politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:46 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Asked whether the administration wants Ukraine to win, he said, "No. No, of course they don't want this." He also said some US decisions have cost civilian lives.</p>]]></description>
-<content:encoded><![CDATA[<p>Asked whether the administration wants Ukraine to win, he said, "No. No, of course they don't want this." He also said some US decisions have cost civilian lives.</p>]]></content:encoded>
-</item>
-<item>
-<title>The dead of Komyshuvakha</title>
-<link>https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o</link>
-<guid isPermaLink="false">brief-2026-12-09::https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o</guid>
-<pubDate>Wed, 09 Dec 2026 06:45:45 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>The BBC traced victims of the Nov. 2 Russian bombing of an underground school shelter that killed at least 72 people, including nurses, rescuers and a librarian. It was the deadliest attack of its kind since the Mariupol theater in 2022.</p>]]></description>
-<content:encoded><![CDATA[<p>The BBC traced victims of the Nov. 2 Russian bombing of an underground school shelter that killed at least 72 people, including nurses, rescuers and a librarian. It was the deadliest attack of its kind since the Mariupol theater in 2022.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
