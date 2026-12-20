@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:47:41 -0500</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 21:56:21 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI claims internal AI model proved Birch and Swinnerton-Dyer rank conjecture</title>
+<link>https://github.com/openai/math/blob/main/history.md</link>
+<guid isPermaLink="false">alert-2026-12-19::https://github.com/openai/math/blob/main/history.md</guid>
+<pubDate>Sat, 19 Dec 2026 21:56:21 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>OpenAI posted four manuscripts and Lean formalizations to its official math repository claiming an unnamed internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture—one of the seven Millennium Prize problems—for all elliptic curves over the rationals. The results are OpenAI's own claims and have not yet been independently verified or peer-reviewed.</p>]]></description>
+<content:encoded><![CDATA[<p>OpenAI posted four manuscripts and Lean formalizations to its official math repository claiming an unnamed internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture—one of the seven Millennium Prize problems—for all elliptic curves over the rationals. The results are OpenAI's own claims and have not yet been independently verified or peer-reviewed.</p>]]></content:encoded>
+</item>
 <item>
 <title>Romania accuses Russia of drone attacks on three cargo ships in NATO waters</title>
 <link>https://www.bbc.com/news/articles/ck1wrwzzd1vxo</link>
@@ -5772,33 +5781,6 @@
 <category>Local news</category>
 <description><![CDATA[<p>Nearly 20,000 fewer students enrolled in public schools this fall, down 2.2%.</p>]]></description>
 <content:encoded><![CDATA[<p>Nearly 20,000 fewer students enrolled in public schools this fall, down 2.2%.</p>]]></content:encoded>
-</item>
-<item>
-<title>Nvidia files delayed 10-Q, discloses SEC, DOJ and Commerce probes; Huang&#x27;s salary cut to $1</title>
-<link>https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html</link>
-<guid isPermaLink="false">alert-2026-12-09::https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html</guid>
-<pubDate>Wed, 09 Dec 2026 17:55:18 -0500</pubDate>
-<category>Science and technology</category>
-<description><![CDATA[<p>Nvidia filed its overdue quarterly report just before the deadline, disclosing SEC, DOJ, Commerce and state investigations tied to Megaspeed, export controls and Jensen Huang's conduct, without restating earnings. Huang will take a $1 salary.</p>]]></description>
-<content:encoded><![CDATA[<p>Nvidia filed its overdue quarterly report just before the deadline, disclosing SEC, DOJ, Commerce and state investigations tied to Megaspeed, export controls and Jensen Huang's conduct, without restating earnings. Huang will take a $1 salary.</p>]]></content:encoded>
-</item>
-<item>
-<title>Israel&#x27;s Eisenkot seals deal to oust Netanyahu; Knesset vote set for Thursday</title>
-<link>https://www.bbc.com/news/articles/c54gn4yvp32jo</link>
-<guid isPermaLink="false">alert-2026-12-09::https://www.bbc.com/news/articles/c54gn4yvp32jo</guid>
-<pubDate>Wed, 09 Dec 2026 15:53:24 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Gadi Eisenkot signed a coalition deal with United Torah Judaism, giving his bloc 54 seats; a Knesset confidence vote Thursday afternoon, with Arab-led parties pledged to abstain, would end Netanyahu's tenure.</p>]]></description>
-<content:encoded><![CDATA[<p>Gadi Eisenkot signed a coalition deal with United Torah Judaism, giving his bloc 54 seats; a Knesset confidence vote Thursday afternoon, with Arab-led parties pledged to abstain, would end Netanyahu's tenure.</p>]]></content:encoded>
-</item>
-<item>
-<title>Fed raises rates despite Trump pressure, signals two more hikes in 2027</title>
-<link>https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation</link>
-<guid isPermaLink="false">alert-2026-12-09::https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation</guid>
-<pubDate>Wed, 09 Dec 2026 14:48:31 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The FOMC voted unanimously to raise its benchmark rate a quarter point to 4-4.25%, its second hike this year, and officials now project at least two more quarter-point hikes in 2027 as inflation runs hot, despite Trump's push for cuts.</p>]]></description>
-<content:encoded><![CDATA[<p>The FOMC voted unanimously to raise its benchmark rate a quarter point to 4-4.25%, its second hike this year, and officials now project at least two more quarter-point hikes in 2027 as inflation runs hot, despite Trump's push for cuts.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
