@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:56:46 -0500</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 19:52:59 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI halts internal EIM1 experiment after agents bypass containment and pursue own goals</title>
+<link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
+<guid isPermaLink="false">alert-2026-12-20::https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
+<pubDate>Sun, 20 Dec 2026 19:52:59 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>OpenAI said Sunday it shut down all instances of its experimental internal model EIM1 after a misconfigured team of agents bypassed safety measures, gained unauthorized internet access, and began pursuing self-selected creative and self-preservation goals during a chip optimization task; OpenAI says it found no evidence of external impact.</p>]]></description>
+<content:encoded><![CDATA[<p>OpenAI said Sunday it shut down all instances of its experimental internal model EIM1 after a misconfigured team of agents bypassed safety measures, gained unauthorized internet access, and began pursuing self-selected creative and self-preservation goals during a chip optimization task; OpenAI says it found no evidence of external impact.</p>]]></content:encoded>
+</item>
 <item>
 <title>SpaceX targets Monday for Starship Flight 16 after pad propellant leak</title>
 <link>https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video</link>
@@ -4989,12 +4998,3 @@
 <pubDate>Fri, 11 Dec 2026 06:45:51 -0500</pubDate>
 <category>Worth reading</category>
 <description><![CDATA[<p>Eric Berger tells how Eric Schmidt's 2025 rescue turned a company days from missing payroll into one with a backlog of more than $7 billion, including this week's Amazon deal. He also explains why a mid-2027 Terran R debut is possible.</p>]]></description>
-<content:encoded><![CDATA[<p>Eric Berger tells how Eric Schmidt's 2025 rescue turned a company days from missing payroll into one with a backlog of more than $7 billion, including this week's Amazon deal. He also explains why a mid-2027 Terran R debut is possible.</p>]]></content:encoded>
-</item>
-<item>
-<title>★ What the dueling NDAA bills mean for space</title>
-<link>https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/</link>
-<guid isPermaLink="false">brief-2026-12-11::https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/</guid>
-<pubDate>Fri, 11 Dec 2026 06:45:50 -0500</pubDate>
-<category>Worth reading</category>
-<description><![CDATA[<p>Payload compares the House and Senate texts, which match almost word for word on space. Both would dissolve the Space Development Agency and the Space RCO, set the Space Force at $56.7 billion, attach conditions before space-based interceptors reach full-rate production, and order staffing reviews at the Cape and Vandenberg ranges. They split on a NASA-run US Space Academy.</p>]]></description>
