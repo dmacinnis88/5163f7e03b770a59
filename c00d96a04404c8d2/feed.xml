@@ -5,8 +5,66 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:57:14 -0500</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:52:45 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI CEO Sam Altman proposes a new U.S. federal agency to regulate frontier AI</title>
+<link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
+<guid isPermaLink="false">alert-2026-12-23::https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</guid>
+<pubDate>Wed, 23 Dec 2026 18:52:45 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>In an X post Wednesday afternoon, OpenAI CEO Sam Altman called for a federal agency focused on the handful of frontier AI labs to set common capability limits, require safety cases, inspect development, and supersede state-by-state rules. Altman also claimed OpenAI has substantially slowed its own capability improvement to focus on safety.</p>]]></description>
+<content:encoded><![CDATA[<p>In an X post Wednesday afternoon, OpenAI CEO Sam Altman called for a federal agency focused on the handful of frontier AI labs to set common capability limits, require safety cases, inspect development, and supersede state-by-state rules. Altman also claimed OpenAI has substantially slowed its own capability improvement to focus on safety.</p>]]></content:encoded>
+</item>
+<item>
+<title>Massachusetts Gov. Maura Healey opts state into Trump&#x27;s school tax credit program starting in 2028</title>
+<link>https://www.wbur.org/news/2026/12/23/massachusetts-healey-school-choice-trump-tax-credit</link>
+<guid isPermaLink="false">alert-2026-12-23::https://www.wbur.org/news/2026/12/23/massachusetts-healey-school-choice-trump-tax-credit</guid>
+<pubDate>Wed, 23 Dec 2026 18:52:45 -0500</pubDate>
+<category>Local news</category>
+<description><![CDATA[<p>Breaking with teachers' unions and a 45-group coalition, Gov. Maura Healey announced Wednesday that Massachusetts will join the federal scholarship tax credit program (up to set -e
+python3 /workspace/news-feed/publish.py --alert \
+  --title "OpenAI CEO Sam Altman proposes a new U.S. federal agency to regulate frontier AI" \
+  --url "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" \
+  --summary "In an X post Wednesday afternoon, OpenAI CEO Sam Altman called for a federal agency focused on the handful of frontier AI labs to set common capability limits, require safety cases, inspect development, and supersede state-by-state rules. Altman also claimed OpenAI has substantially slowed its own capability improvement to focus on safety." \
+  --category "Science and technology"
+
+python3 /workspace/news-feed/publish.py --alert \
+  --title "Massachusetts Gov. Maura Healey opts state into Trump's school tax credit program starting in 2028" \
+  --url "https://www.wbur.org/news/2026/12/23/massachusetts-healey-school-choice-trump-tax-credit" \
+  --summary "Breaking with teachers' unions and a 45-group coalition, Gov. Maura Healey announced Wednesday that Massachusetts will join the federal scholarship tax credit program (up to $1,700 per donor) in 2028 — a year after its Jan. 1 launch — to put oversight safeguards in place first." \
+  --category "Local news"
+
+cat &gt;&gt; /workspace/news-log/covered.md &lt;&lt;'EOF'
+2026-12-23 — Alert 6:49 PM ET watch [Science and technology]: OpenAI CEO Sam Altman proposes a new U.S. federal agency to regulate frontier AI — dual mandate on safety and broad access, focused on the handful of labs building systems capable of catastrophic harm, with common capability limits, safety cases, inspection authority, eventual relative-intelligence caps, a national framework over state-by-state laws, and international standards; Altman also claims OpenAI has "substantially slowed" its own capability improvement for safety (X @sama 3:56 PM ET, TechCrunch, The Information, Washington Examiner, SiliconANGLE, Anadolu Ajansı).
+2026-12-23 — Alert 6:49 PM ET watch [Local news]: Massachusetts Gov. Maura Healey opts Massachusetts into Trump's Federal Scholarship Tax Credit program (up to $1,700 tax credit for K-12 scholarship donations) starting in 2028 — a year after its Jan. 1 launch — breaking with teachers' unions and a coalition of 45 organizations, joining blue-state peers NY, PA, and CT (WBUR, Boston Globe paywall, Bloomberg, CBS News, NBC Boston, NBC News).
+EOF
+
+echo "DONE_OK"
+wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
+,700 per donor) in 2028 — a year after its Jan. 1 launch — to put oversight safeguards in place first.</p>]]></description>
+<content:encoded><![CDATA[<p>Breaking with teachers' unions and a 45-group coalition, Gov. Maura Healey announced Wednesday that Massachusetts will join the federal scholarship tax credit program (up to set -e
+python3 /workspace/news-feed/publish.py --alert \
+  --title "OpenAI CEO Sam Altman proposes a new U.S. federal agency to regulate frontier AI" \
+  --url "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" \
+  --summary "In an X post Wednesday afternoon, OpenAI CEO Sam Altman called for a federal agency focused on the handful of frontier AI labs to set common capability limits, require safety cases, inspect development, and supersede state-by-state rules. Altman also claimed OpenAI has substantially slowed its own capability improvement to focus on safety." \
+  --category "Science and technology"
+
+python3 /workspace/news-feed/publish.py --alert \
+  --title "Massachusetts Gov. Maura Healey opts state into Trump's school tax credit program starting in 2028" \
+  --url "https://www.wbur.org/news/2026/12/23/massachusetts-healey-school-choice-trump-tax-credit" \
+  --summary "Breaking with teachers' unions and a 45-group coalition, Gov. Maura Healey announced Wednesday that Massachusetts will join the federal scholarship tax credit program (up to $1,700 per donor) in 2028 — a year after its Jan. 1 launch — to put oversight safeguards in place first." \
+  --category "Local news"
+
+cat &gt;&gt; /workspace/news-log/covered.md &lt;&lt;'EOF'
+2026-12-23 — Alert 6:49 PM ET watch [Science and technology]: OpenAI CEO Sam Altman proposes a new U.S. federal agency to regulate frontier AI — dual mandate on safety and broad access, focused on the handful of labs building systems capable of catastrophic harm, with common capability limits, safety cases, inspection authority, eventual relative-intelligence caps, a national framework over state-by-state laws, and international standards; Altman also claims OpenAI has "substantially slowed" its own capability improvement for safety (X @sama 3:56 PM ET, TechCrunch, The Information, Washington Examiner, SiliconANGLE, Anadolu Ajansı).
+2026-12-23 — Alert 6:49 PM ET watch [Local news]: Massachusetts Gov. Maura Healey opts Massachusetts into Trump's Federal Scholarship Tax Credit program (up to $1,700 tax credit for K-12 scholarship donations) starting in 2028 — a year after its Jan. 1 launch — breaking with teachers' unions and a coalition of 45 organizations, joining blue-state peers NY, PA, and CT (WBUR, Boston Globe paywall, Bloomberg, CBS News, NBC Boston, NBC News).
+EOF
+
+echo "DONE_OK"
+wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
+,700 per donor) in 2028 — a year after its Jan. 1 launch — to put oversight safeguards in place first.</p>]]></content:encoded>
+</item>
 <item>
 <title>Two-day Christmas ceasefire between Russia and Ukraine begins</title>
 <link>https://www.bbc.com/news/articles/c9m228j70d4go</link>
