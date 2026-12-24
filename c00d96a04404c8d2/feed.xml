@@ -5,8 +5,35 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:54:09 -0500</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 14:53:41 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Libya&#x27;s Khalifa Haftar formally hands military command to son</title>
+<link>https://www.al-monitor.com/originals/2026/12/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-his-son</link>
+<guid isPermaLink="false">alert-2026-12-24::https://www.al-monitor.com/originals/2026/12/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-his-son</guid>
+<pubDate>Thu, 24 Dec 2026 14:53:41 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Eastern Libyan commander Khalifa Haftar (83) formally handed command of eastern armed forces to his son Saddam Haftar (39) in a speech marking Libya's 75th independence anniversary, consolidating family control over the east, much of the south, and most oilfields despite rejection from Tripoli's rival parliament.</p>]]></description>
+<content:encoded><![CDATA[<p>Eastern Libyan commander Khalifa Haftar (83) formally handed command of eastern armed forces to his son Saddam Haftar (39) in a speech marking Libya's 75th independence anniversary, consolidating family control over the east, much of the south, and most oilfields despite rejection from Tripoli's rival parliament.</p>]]></content:encoded>
+</item>
+<item>
+<title>Christmas Eve storm knocks out power to 100,000+ across New England</title>
+<link>https://www.nbcboston.com/news/local/massachusetts-power-outages-due-to-christmas-eve-storm/4068358/</link>
+<guid isPermaLink="false">alert-2026-12-24::https://www.nbcboston.com/news/local/massachusetts-power-outages-due-to-christmas-eve-storm/4068358/</guid>
+<pubDate>Thu, 24 Dec 2026 14:53:41 -0500</pubDate>
+<category>Local news</category>
+<description><![CDATA[<p>More than 100,000 customers across New England are without power as of 3 p.m. ET (over 46,000 in CT, 20,000 in ME, 13,000 in RI, 11,000 each in MA and NH, and 7,000 in VT), with 45-55 mph gusts expected across Greater Boston and outages forecast to rise overnight.</p>]]></description>
+<content:encoded><![CDATA[<p>More than 100,000 customers across New England are without power as of 3 p.m. ET (over 46,000 in CT, 20,000 in ME, 13,000 in RI, 11,000 each in MA and NH, and 7,000 in VT), with 45-55 mph gusts expected across Greater Boston and outages forecast to rise overnight.</p>]]></content:encoded>
+</item>
+<item>
+<title>Kinshasa flooding kills at least 115 in Congo this week</title>
+<link>https://apnews.com/article/congo-flooding-kinshasa-91d8e043e8760a68902b659ddaf03b6e</link>
+<guid isPermaLink="false">alert-2026-12-24::https://apnews.com/article/congo-flooding-kinshasa-91d8e043e8760a68902b659ddaf03b6e</guid>
+<pubDate>Thu, 24 Dec 2026 14:53:40 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Flooding from torrential rains in Congo's capital Kinshasa killed at least 115 people this week — including 81 on Wednesday and Thursday alone — with 12 missing, more than 5,600 households affected, and at least 10 health facilities damaged, according to a health ministry report seen by Reuters.</p>]]></description>
+<content:encoded><![CDATA[<p>Flooding from torrential rains in Congo's capital Kinshasa killed at least 115 people this week — including 81 on Wednesday and Thursday alone — with 12 missing, more than 5,600 households affected, and at least 10 health facilities damaged, according to a health ministry report seen by Reuters.</p>]]></content:encoded>
+</item>
 <item>
 <title>Update: Christmas Eve ISS spacewalk ends after stuck clamp delays cooling-pump swap</title>
 <link>https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/</link>
@@ -5779,24 +5806,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>US politics</category>
 <description><![CDATA[<p>Trump-appointed Judge Trevor McFadden dismissed the classified-leak charge against James Comey, ruling the DOJ couldn't use a criminal information to beat the five-year statute of limitations; Trump says DOJ will refile elsewhere. A separate threats case remains pending.</p>]]></description>
 <content:encoded><![CDATA[<p>Trump-appointed Judge Trevor McFadden dismissed the classified-leak charge against James Comey, ruling the DOJ couldn't use a criminal information to beat the five-year statute of limitations; Trump says DOJ will refile elsewhere. A separate threats case remains pending.</p>]]></content:encoded>
-</item>
-<item>
-<title>SpaceX officially targets Dec. 20 for Starship Flight 16</title>
-<link>https://x.com/SpaceX/status/2132551060375933140</link>
-<guid isPermaLink="false">alert-2026-12-14::https://x.com/SpaceX/status/2132551060375933140</guid>
-<pubDate>Mon, 14 Dec 2026 14:52:42 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>Marking one month since the first Starship catch, SpaceX said Flight 16 is targeting launch as early as Sunday, Dec. 20, pending regulatory approval, confirming the date earlier flagged only in FAA notices.</p>]]></description>
-<content:encoded><![CDATA[<p>Marking one month since the first Starship catch, SpaceX said Flight 16 is targeting launch as early as Sunday, Dec. 20, pending regulatory approval, confirming the date earlier flagged only in FAA notices.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Russia agrees to Dec. 24–26 Christmas ceasefire, making a nine-day holiday truce</title>
-<link>https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump</link>
-<guid isPermaLink="false">alert-2026-12-14::https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump</guid>
-<pubDate>Mon, 14 Dec 2026 13:55:11 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>At the G20 opening in Miami, Trump said Putin agreed to his and Zelensky's request to add a Dec. 24–26 ceasefire to the New Year's and Orthodox Christmas truces. Russia's defense ministry says the pause covers front lines and long-range strikes.</p>]]></description>
-<content:encoded><![CDATA[<p>At the G20 opening in Miami, Trump said Putin agreed to his and Zelensky's request to add a Dec. 24–26 ceasefire to the New Year's and Orthodox Christmas truces. Russia's defense ministry says the pause covers front lines and long-range strikes.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
