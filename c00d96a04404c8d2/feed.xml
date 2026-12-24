@@ -5,8 +5,26 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 16:50:51 -0500</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 18:58:37 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Axios: Witkoff held secret Taliban backchannel talks behind Mahmood Habibi breakthrough</title>
+<link>https://www.axios.com/2026/12/24/witkoff-backchannel-taliban-pakistan-missing-american-habibi</link>
+<guid isPermaLink="false">alert-2026-12-24::https://www.axios.com/2026/12/24/witkoff-backchannel-taliban-pakistan-missing-american-habibi</guid>
+<pubDate>Thu, 24 Dec 2026 18:58:37 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Axios reports (citing two sources) that White House envoy Steve Witkoff conducted undisclosed backchannel negotiations with the Taliban through Pakistani special envoy Umer Farooq—including at least three written exchanges since October—that prompted the Taliban to reveal missing Afghan-American Mahmood Shah Habibi was dead and could help free two remaining wrongfully detained Americans in Afghanistan.</p>]]></description>
+<content:encoded><![CDATA[<p>Axios reports (citing two sources) that White House envoy Steve Witkoff conducted undisclosed backchannel negotiations with the Taliban through Pakistani special envoy Umer Farooq—including at least three written exchanges since October—that prompted the Taliban to reveal missing Afghan-American Mahmood Shah Habibi was dead and could help free two remaining wrongfully detained Americans in Afghanistan.</p>]]></content:encoded>
+</item>
+<item>
+<title>NH storm escalates: Flash flood warnings, Holderness mandatory evacuation, Conway shelter</title>
+<link>https://www.wmur.com/article/flash-flood-warnings-evacuations-reported-across-nh-due-to-heavy-rain/74791857</link>
+<guid isPermaLink="false">alert-2026-12-24::https://www.wmur.com/article/flash-flood-warnings-evacuations-reported-across-nh-due-to-heavy-rain/74791857</guid>
+<pubDate>Thu, 24 Dec 2026 18:58:35 -0500</pubDate>
+<category>Local news</category>
+<description><![CDATA[<p>Update on the Christmas Eve storm: NWS issued Flash Flood Warnings across northern and central New Hampshire through 9 p.m. and 12:45 a.m. ET (plus parts of Bristol and Plymouth counties in MA and Bristol and Newport counties in RI through 10:30 p.m.). Holderness ordered a mandatory evacuation starting at 10 p.m. ET Thursday for North River, South River, and Avery streets, and Conway is opening an emergency shelter at 9 p.m. at Kennett High School as the Saco River approaches flood stage.</p>]]></description>
+<content:encoded><![CDATA[<p>Update on the Christmas Eve storm: NWS issued Flash Flood Warnings across northern and central New Hampshire through 9 p.m. and 12:45 a.m. ET (plus parts of Bristol and Plymouth counties in MA and Bristol and Newport counties in RI through 10:30 p.m.). Holderness ordered a mandatory evacuation starting at 10 p.m. ET Thursday for North River, South River, and Avery streets, and Conway is opening an emergency shelter at 9 p.m. at Kennett High School as the Saco River approaches flood stage.</p>]]></content:encoded>
+</item>
 <item>
 <title>Trump says U.S. will decide within weeks on possible Cuba military action</title>
 <link>https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313</link>
@@ -5851,15 +5869,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Local news</category>
 <description><![CDATA[<p>The Adams Morgan newcomer from the Tail Up Goat team gained a star, but Xiquet and Rose's Luxury lost theirs in a net loss for DC, which now has 20 starred restaurants.</p>]]></description>
 <content:encoded><![CDATA[<p>The Adams Morgan newcomer from the Tail Up Goat team gained a star, but Xiquet and Rose's Luxury lost theirs in a net loss for DC, which now has 20 starred restaurants.</p>]]></content:encoded>
-</item>
-<item>
-<title>Judge tosses DOJ&#x27;s Comey leak case</title>
-<link>https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html</link>
-<guid isPermaLink="false">alert-2026-12-14::https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html</guid>
-<pubDate>Mon, 14 Dec 2026 16:55:06 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Trump-appointed Judge Trevor McFadden dismissed the classified-leak charge against James Comey, ruling the DOJ couldn't use a criminal information to beat the five-year statute of limitations; Trump says DOJ will refile elsewhere. A separate threats case remains pending.</p>]]></description>
-<content:encoded><![CDATA[<p>Trump-appointed Judge Trevor McFadden dismissed the classified-leak charge against James Comey, ruling the DOJ couldn't use a criminal information to beat the five-year statute of limitations; Trump says DOJ will refile elsewhere. A separate threats case remains pending.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
