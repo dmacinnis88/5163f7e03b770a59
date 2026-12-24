@@ -5,8 +5,26 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 09:56:03 -0500</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 12:56:28 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Singapore to criminally charge Megaspeed in Nvidia chip-smuggling probe</title>
+<link>https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/</link>
+<guid isPermaLink="false">alert-2026-12-24::https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/</guid>
+<pubDate>Thu, 24 Dec 2026 12:56:28 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>Singapore authorities will bring two criminal charges Monday (Dec. 28) against cloud provider Megaspeed International under the Corruption, Drug Trafficking and Other Serious Crimes Act over allegedly handling, converting, or transferring criminal proceeds. Megaspeed sits at the center of U.S. allegations of diverting advanced Nvidia chips to China and ties to former executive Alice Huang.</p>]]></description>
+<content:encoded><![CDATA[<p>Singapore authorities will bring two criminal charges Monday (Dec. 28) against cloud provider Megaspeed International under the Corruption, Drug Trafficking and Other Serious Crimes Act over allegedly handling, converting, or transferring criminal proceeds. Megaspeed sits at the center of U.S. allegations of diverting advanced Nvidia chips to China and ties to former executive Alice Huang.</p>]]></content:encoded>
+</item>
+<item>
+<title>Trump says he will sign sweeping chip export-controls bill despite reservations</title>
+<link>https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312</link>
+<guid isPermaLink="false">alert-2026-12-24::https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312</guid>
+<pubDate>Thu, 24 Dec 2026 12:56:28 -0500</pubDate>
+<category>US politics</category>
+<description><![CDATA[<p>President Trump told NBC News he will sign Congress's unanimously passed Export Controls Modernization Act 'soon, as it gets sent to me' and will not veto it, reversing days of uncertainty after warning Wednesday it could spark a 'large-scale trade war.' China's foreign ministry warned Thursday morning of 'resolute countermeasures' if the legislation is not halted.</p>]]></description>
+<content:encoded><![CDATA[<p>President Trump told NBC News he will sign Congress's unanimously passed Export Controls Modernization Act 'soon, as it gets sent to me' and will not veto it, reversing days of uncertainty after warning Wednesday it could spark a 'large-scale trade war.' China's foreign ministry warned Thursday morning of 'resolute countermeasures' if the legislation is not halted.</p>]]></content:encoded>
+</item>
 <item>
 <title>Projectile hits tanker off Oman; 2 Indian crew missing, 3 injured amid Hormuz shipping attacks</title>
 <link>https://indianexpress.com/article/world/indian-seafarers-missing-projectile-strikes-oil-tanker-mt-al-tarf-gulf-of-oman-shinas-11019898/</link>
@@ -5761,15 +5779,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Foreign affairs and defense</category>
 <description><![CDATA[<p>At the G20 opening in Miami, Trump said Putin agreed to his and Zelensky's request to add a Dec. 24–26 ceasefire to the New Year's and Orthodox Christmas truces. Russia's defense ministry says the pause covers front lines and long-range strikes.</p>]]></description>
 <content:encoded><![CDATA[<p>At the G20 opening in Miami, Trump said Putin agreed to his and Zelensky's request to add a Dec. 24–26 ceasefire to the New Year's and Orthodox Christmas truces. Russia's defense ministry says the pause covers front lines and long-range strikes.</p>]]></content:encoded>
-</item>
-<item>
-<title>Supreme Court leaves Texas and Louisiana Ten Commandments classroom laws in place</title>
-<link>https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/</link>
-<guid isPermaLink="false">alert-2026-12-14::https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/</guid>
-<pubDate>Mon, 14 Dec 2026 10:48:55 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The justices declined Monday to hear challenges to the laws requiring the Ten Commandments in every public school classroom, leaving intact 5th Circuit rulings, including a 9-8 decision upholding Texas's law.</p>]]></description>
-<content:encoded><![CDATA[<p>The justices declined Monday to hear challenges to the laws requiring the Ten Commandments in every public school classroom, leaving intact 5th Circuit rulings, including a 9-8 decision upholding Texas's law.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
