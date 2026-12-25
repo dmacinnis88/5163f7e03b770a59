@@ -5,8 +5,26 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 16:57:11 -0500</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 17:57:23 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Finland reports second suspected Russian airspace violation in three days</title>
+<link>https://www.afp.com/en/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile</link>
+<guid isPermaLink="false">alert-2026-12-25::https://www.afp.com/en/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile</guid>
+<pubDate>Fri, 25 Dec 2026 17:57:23 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Hours after summoning Russia's ambassador over the Dec. 23 shootdown of what Finland says was highly likely a Russian Kh-101 cruise missile, Finland's Defense Ministry reported a new suspected airspace violation by a Russian military aircraft over the Gulf of Finland near Porvoo. Defense Minister Antti Häkkänen said an investigation was opened immediately.</p>]]></description>
+<content:encoded><![CDATA[<p>Hours after summoning Russia's ambassador over the Dec. 23 shootdown of what Finland says was highly likely a Russian Kh-101 cruise missile, Finland's Defense Ministry reported a new suspected airspace violation by a Russian military aircraft over the Gulf of Finland near Porvoo. Defense Minister Antti Häkkänen said an investigation was opened immediately.</p>]]></content:encoded>
+</item>
+<item>
+<title>Russia launches ballistic missiles at Kyiv ~1 hour after Christmas truce ends</title>
+<link>https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/</link>
+<guid isPermaLink="false">alert-2026-12-25::https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/</guid>
+<pubDate>Fri, 25 Dec 2026 17:57:21 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>About an hour after the first U.S.-brokered 48-hour Christmas ceasefire expired at 4:01 p.m. ET (11:01 p.m. Kyiv time), Russia resumed missile strikes on Kyiv, hitting critical infrastructure and causing power and water outages according to Mayor Vitali Klitschko. Ukraine's Air Force also tracked drones approaching Kyiv and Zaporizhzhia oblasts; no official casualty toll or confirmed missile types had been released yet.</p>]]></description>
+<content:encoded><![CDATA[<p>About an hour after the first U.S.-brokered 48-hour Christmas ceasefire expired at 4:01 p.m. ET (11:01 p.m. Kyiv time), Russia resumed missile strikes on Kyiv, hitting critical infrastructure and causing power and water outages according to Mayor Vitali Klitschko. Ukraine's Air Force also tracked drones approaching Kyiv and Zaporizhzhia oblasts; no official casualty toll or confirmed missile types had been released yet.</p>]]></content:encoded>
+</item>
 <item>
 <title>Air strike hits fuel vessel at Yemen&#x27;s Ras Isa port, Houthis say 2 killed</title>
 <link>https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port</link>
@@ -5816,24 +5834,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Local news</category>
 <description><![CDATA[<p>Firefighters found six people dead after an overnight blaze in Acton, near the New Hampshire line. The cause is undetermined.</p>]]></description>
 <content:encoded><![CDATA[<p>Firefighters found six people dead after an overnight blaze in Acton, near the New Hampshire line. The cause is undetermined.</p>]]></content:encoded>
-</item>
-<item>
-<title>House fails again to advance the $1.15 trillion defense bill</title>
-<link>https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/</link>
-<guid isPermaLink="false">alert-2026-12-15::https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/</guid>
-<pubDate>Tue, 15 Dec 2026 17:47:41 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The rule for the NDAA failed 212-216 as Massie, Spartz, Davidson and Burchett joined Democrats, the bill's second procedural defeat in a week during Congress's final week. Speaker Johnson's next move is unclear.</p>]]></description>
-<content:encoded><![CDATA[<p>The rule for the NDAA failed 212-216 as Massie, Spartz, Davidson and Burchett joined Democrats, the bill's second procedural defeat in a week during Congress's final week. Speaker Johnson's next move is unclear.</p>]]></content:encoded>
-</item>
-<item>
-<title>Zelensky says he&#x27;s ready to step down if Russia ends the war</title>
-<link>https://m.economictimes.com/news/international/world-news/zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war/amp_articleshow/136771097.cms</link>
-<guid isPermaLink="false">alert-2026-12-15::https://m.economictimes.com/news/international/world-news/zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war/amp_articleshow/136771097.cms</guid>
-<pubDate>Tue, 15 Dec 2026 17:47:40 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>In a Reuters interview in Kyiv, Zelensky said he would leave office and not seek re-election if it would end the war, rejecting Putin's G20 claim that Ukraine lacks a legitimate government. He also said Trump asked him last week to go to Moscow for talks with Putin.</p>]]></description>
-<content:encoded><![CDATA[<p>In a Reuters interview in Kyiv, Zelensky said he would leave office and not seek re-election if it would end the war, rejecting Putin's G20 claim that Ukraine lacks a legitimate government. He also said Trump asked him last week to go to Moscow for talks with Putin.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
