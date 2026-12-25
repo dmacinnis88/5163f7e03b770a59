@@ -5,8 +5,35 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 12:23:38 -0500</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 12:57:50 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Russia briefly reopens, then closes Crimean Bridge to limited car traffic</title>
+<link>https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/</link>
+<guid isPermaLink="false">alert-2026-12-25::https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/</guid>
+<pubDate>Fri, 25 Dec 2026 12:57:49 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Russian authorities resumed limited passenger car traffic Friday morning under an unspecified temporary scheme (reportedly diverting cars onto a railway track past the collapsed road span, barring trucks, EVs, and hybrids), then closed the crossing again several hours later citing unspecified maintenance work.</p>]]></description>
+<content:encoded><![CDATA[<p>Russian authorities resumed limited passenger car traffic Friday morning under an unspecified temporary scheme (reportedly diverting cars onto a railway track past the collapsed road span, barring trucks, EVs, and hybrids), then closed the crossing again several hours later citing unspecified maintenance work.</p>]]></content:encoded>
+</item>
+<item>
+<title>Christmas storm outages hit 203,000 U.S.-wide as Maine tops 107,000 and NH floods</title>
+<link>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</link>
+<guid isPermaLink="false">alert-2026-12-25::https://www.bbc.co.uk/news/articles/ck055pjm7gyno</guid>
+<pubDate>Fri, 25 Dec 2026 12:57:49 -0500</pubDate>
+<category>Local news</category>
+<description><![CDATA[<p>Maine surged past 133,000 outages Friday morning (107,000+ still out at 12:30 p.m. ET) and New England topped 150,000, lifting U.S.-wide outages to ~203,000 alongside ~360 Friday flight cancellations. Nearly 6 inches of rain flooded every building at NH's Black Mountain ski resort and parts of Plymouth.</p>]]></description>
+<content:encoded><![CDATA[<p>Maine surged past 133,000 outages Friday morning (107,000+ still out at 12:30 p.m. ET) and New England topped 150,000, lifting U.S.-wide outages to ~203,000 alongside ~360 Friday flight cancellations. Nearly 6 inches of rain flooded every building at NH's Black Mountain ski resort and parts of Plymouth.</p>]]></content:encoded>
+</item>
+<item>
+<title>Crowd crush at Christmas charity event in southern Nigeria kills at least 19</title>
+<link>https://www.nbcnews.com/world/africa/christmas-charity-event-stampede-southern-nigeria-least-19-dead-rcna616407</link>
+<guid isPermaLink="false">alert-2026-12-25::https://www.nbcnews.com/world/africa/christmas-charity-event-stampede-southern-nigeria-least-19-dead-rcna616407</guid>
+<pubDate>Fri, 25 Dec 2026 12:57:49 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>At least 19 people died and 12 were injured in a stampede in Calabar, Cross River State, during a Christmas food distribution at the City Boy Movement secretariat. Police confirmed the toll; AP says a senator organized it and the cause was unclear, while Reuters reports crowds gathered after a false report of a handout.</p>]]></description>
+<content:encoded><![CDATA[<p>At least 19 people died and 12 were injured in a stampede in Calabar, Cross River State, during a Christmas food distribution at the City Boy Movement secretariat. Police confirmed the toll; AP says a senator organized it and the cause was unclear, while Reuters reports crowds gathered after a false report of a handout.</p>]]></content:encoded>
+</item>
 <item>
 <title>Japan approves record $82.8B defense budget, raises U.S. troop support to $10.25B</title>
 <link>https://apnews.com/article/japan-defense-budget-drones-submarine-china-us-5587205315623281aa50101d5514ec9c</link>
@@ -5753,15 +5780,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>US politics</category>
 <description><![CDATA[<p>Hennepin County charged Border Patrol agent Ochoa with two counts of second-degree murder in the shooting of ICU nurse Alex Pretti during Operation Metro Surge. He is not in custody; a judge issued a nationwide warrant with $1 million bail.</p>]]></description>
 <content:encoded><![CDATA[<p>Hennepin County charged Border Patrol agent Ochoa with two counts of second-degree murder in the shooting of ICU nurse Alex Pretti during Operation Metro Surge. He is not in custody; a judge issued a nationwide warrant with $1 million bail.</p>]]></content:encoded>
-</item>
-<item>
-<title>FDA approves the first multi-cancer blood test</title>
-<link>https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older</link>
-<guid isPermaLink="false">alert-2026-12-15::https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older</guid>
-<pubDate>Tue, 15 Dec 2026 12:48:10 -0500</pubDate>
-<category>Science and technology</category>
-<description><![CDATA[<p>The FDA approved Grail's Galleri, a single blood draw that screens adults 50 and older for signals from dozens of cancers, including pancreatic, ovarian and liver cancers that have no recommended screening test.</p>]]></description>
-<content:encoded><![CDATA[<p>The FDA approved Grail's Galleri, a single blood draw that screens adults 50 and older for signals from dozens of cancers, including pancreatic, ovarian and liver cancers that have no recommended screening test.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
