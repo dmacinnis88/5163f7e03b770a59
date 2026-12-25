@@ -5,8 +5,26 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 13:54:27 -0500</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:55:52 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention</title>
+<link>https://www.independent.co.uk/news/cuba-trinidad-and-tobago-trinidad-havana-donald-trump-b3108473.html</link>
+<guid isPermaLink="false">alert-2026-12-25::https://www.independent.co.uk/news/cuba-trinidad-and-tobago-trinidad-havana-donald-trump-b3108473.html</guid>
+<pubDate>Fri, 25 Dec 2026 15:55:52 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Trinidad and Tobago downgraded diplomatic ties with Cuba effective immediately and is withdrawing personnel from Havana over concerns about a possible U.S. military intervention, while maintaining consular relations. The move ends full diplomatic ties dating back to 1972; Washington welcomed it and Havana condemned it.</p>]]></description>
+<content:encoded><![CDATA[<p>Trinidad and Tobago downgraded diplomatic ties with Cuba effective immediately and is withdrawing personnel from Havana over concerns about a possible U.S. military intervention, while maintaining consular relations. The move ends full diplomatic ties dating back to 1972; Washington welcomed it and Havana condemned it.</p>]]></content:encoded>
+</item>
+<item>
+<title>Kataib Hezbollah claims drone attack on US base in Kuwait; Kuwait says drones launched from Iraq</title>
+<link>https://www.jpost.com/middle-east/article-919377</link>
+<guid isPermaLink="false">alert-2026-12-25::https://www.jpost.com/middle-east/article-919377</guid>
+<pubDate>Fri, 25 Dec 2026 15:55:52 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Iran-backed Iraqi militia Kataib Hezbollah said Friday it targeted a U.S. base in Kuwait on Thursday in retaliation for recent U.S. strikes, shortly after Kuwait's Foreign Ministry said the drone attacks came from Iraqi territory and urged Baghdad to stop them. Iraqi PM Ali al-Zaidi separately pledged Friday to bring all weapons under state control within six months.</p>]]></description>
+<content:encoded><![CDATA[<p>Iran-backed Iraqi militia Kataib Hezbollah said Friday it targeted a U.S. base in Kuwait on Thursday in retaliation for recent U.S. strikes, shortly after Kuwait's Foreign Ministry said the drone attacks came from Iraqi territory and urged Baghdad to stop them. Iraqi PM Ali al-Zaidi separately pledged Friday to bring all weapons under state control within six months.</p>]]></content:encoded>
+</item>
 <item>
 <title>Ousted Bangladesh PM Sheikh Hasina sets Dec. 28 return from exile in India</title>
 <link>https://www.dawn.com/news/2053731</link>
@@ -5789,15 +5807,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Foreign affairs and defense</category>
 <description><![CDATA[<p>In a Reuters interview in Kyiv, Zelensky said he would leave office and not seek re-election if it would end the war, rejecting Putin's G20 claim that Ukraine lacks a legitimate government. He also said Trump asked him last week to go to Moscow for talks with Putin.</p>]]></description>
 <content:encoded><![CDATA[<p>In a Reuters interview in Kyiv, Zelensky said he would leave office and not seek re-election if it would end the war, rejecting Putin's G20 claim that Ukraine lacks a legitimate government. He also said Trump asked him last week to go to Moscow for talks with Putin.</p>]]></content:encoded>
-</item>
-<item>
-<title>Minnesota charges Border Patrol agent with murder in Alex Pretti killing</title>
-<link>https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge</link>
-<guid isPermaLink="false">alert-2026-12-15::https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge</guid>
-<pubDate>Tue, 15 Dec 2026 15:48:03 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>Hennepin County charged Border Patrol agent Ochoa with two counts of second-degree murder in the shooting of ICU nurse Alex Pretti during Operation Metro Surge. He is not in custody; a judge issued a nationwide warrant with $1 million bail.</p>]]></description>
-<content:encoded><![CDATA[<p>Hennepin County charged Border Patrol agent Ochoa with two counts of second-degree murder in the shooting of ICU nurse Alex Pretti during Operation Metro Surge. He is not in custody; a judge issued a nationwide warrant with $1 million bail.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
