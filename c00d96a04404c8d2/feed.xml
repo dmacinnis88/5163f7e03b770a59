@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 11:54:23 -0500</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:49:49 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>High Wind Watch issued for Washington, D.C., suburban MD, and Northern VA (Mon. Dec. 28)</title>
+<link>https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=lwx&amp;wwa=high%20wind%20watch</link>
+<guid isPermaLink="false">alert-2026-12-26::https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=lwx&amp;wwa=high%20wind%20watch</guid>
+<pubDate>Sat, 26 Dec 2026 12:49:49 -0500</pubDate>
+<category>Local news</category>
+<description><![CDATA[<p>The National Weather Service Baltimore/Washington office issued a High Wind Watch at 12:45 p.m. EST Saturday for Monday, Dec. 28 (6:00 a.m.–6:00 p.m. EST), warning of northwest winds of 20–30 mph with widespread gusts of 45–55 mph and isolated peak gusts up to around 60 mph possible. Combined with saturated ground, NWS warns downed trees, power lines, and widespread power outages are possible, with peak gusts most likely mid-morning through mid-afternoon.</p>]]></description>
+<content:encoded><![CDATA[<p>The National Weather Service Baltimore/Washington office issued a High Wind Watch at 12:45 p.m. EST Saturday for Monday, Dec. 28 (6:00 a.m.–6:00 p.m. EST), warning of northwest winds of 20–30 mph with widespread gusts of 45–55 mph and isolated peak gusts up to around 60 mph possible. Combined with saturated ground, NWS warns downed trees, power lines, and widespread power outages are possible, with peak gusts most likely mid-morning through mid-afternoon.</p>]]></content:encoded>
+</item>
 <item>
 <title>Ant Group open-sources Ling-3.3-flash, ranking No. 2 among open-weight models &gt;150B</title>
 <link>https://mlq.ai/news/ant-releases-open-weight-ling-33-flash-a-560b-model-with-1m-context/</link>
