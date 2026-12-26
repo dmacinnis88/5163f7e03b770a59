@@ -5,8 +5,26 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 10:57:52 -0500</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 11:54:23 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Ant Group open-sources Ling-3.3-flash, ranking No. 2 among open-weight models &gt;150B</title>
+<link>https://mlq.ai/news/ant-releases-open-weight-ling-33-flash-a-560b-model-with-1m-context/</link>
+<guid isPermaLink="false">alert-2026-12-26::https://mlq.ai/news/ant-releases-open-weight-ling-33-flash-a-560b-model-with-1m-context/</guid>
+<pubDate>Sat, 26 Dec 2026 11:54:23 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>Ant Group's inclusionAI announced the MIT-licensed release of Ling-3.3-flash (560B total, 25B active, 1M-token multimodal context). Artificial Analysis independently scores it 41 on its Intelligence Index (#2 of 19 open-weight models &gt;150B, median 30), while Ant Group reports an 11-point jump over Ling-3.2-flash and gains across science, agentic, and long-context throughput benchmarks.</p>]]></description>
+<content:encoded><![CDATA[<p>Ant Group's inclusionAI announced the MIT-licensed release of Ling-3.3-flash (560B total, 25B active, 1M-token multimodal context). Artificial Analysis independently scores it 41 on its Intelligence Index (#2 of 19 open-weight models &gt;150B, median 30), while Ant Group reports an 11-point jump over Ling-3.2-flash and gains across science, agentic, and long-context throughput benchmarks.</p>]]></content:encoded>
+</item>
+<item>
+<title>Unrest escalates in Bangladesh ahead of Hasina&#x27;s planned return; 20+ districts cut off</title>
+<link>https://www.bbc.com/news/articles/cqrkk011ggjno</link>
+<guid isPermaLink="false">alert-2026-12-26::https://www.bbc.com/news/articles/cqrkk011ggjno</guid>
+<pubDate>Sat, 26 Dec 2026 11:54:23 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Thousands of supporters of ousted PM Sheikh Hasina's banned Awami League blocked highways in Faridpur, cutting off more than 20 southern and southwestern districts from Dhaka; three Border Guard vehicles were burned and two people shot. Authorities suspended all import/export traffic at the Benapole India border port for two days and set up 43 checkpoints ahead of her planned Monday return.</p>]]></description>
+<content:encoded><![CDATA[<p>Thousands of supporters of ousted PM Sheikh Hasina's banned Awami League blocked highways in Faridpur, cutting off more than 20 southern and southwestern districts from Dhaka; three Border Guard vehicles were burned and two people shot. Authorities suspended all import/export traffic at the Benapole India border port for two days and set up 43 checkpoints ahead of her planned Monday return.</p>]]></content:encoded>
+</item>
 <item>
 <title>Second Christmas food-distribution stampede in Nigeria kills at least 20 women</title>
 <link>https://wtop.com/world/2026/12/20-women-killed-in-second-stampede-during-christmas-food-distribution-in-nigeria/</link>
