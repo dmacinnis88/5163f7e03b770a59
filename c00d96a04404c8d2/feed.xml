@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 06:49:34 -0500</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 07:56:54 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Flood Watch issued for Washington, D.C., Md. and Va. ahead of Sunday night–Monday storm</title>
+<link>https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=LWX&amp;wwa=flood+watch</link>
+<guid isPermaLink="false">alert-2026-12-26::https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=LWX&amp;wwa=flood+watch</guid>
+<pubDate>Sat, 26 Dec 2026 07:56:54 -0500</pubDate>
+<category>Local news</category>
+<description><![CDATA[<p>NWS Baltimore/Washington issued a Flood Watch for D.C. and nearby Maryland and Virginia suburbs from late Sunday night (Dec. 27) through Monday evening (Dec. 28, 7:00 p.m. EST), warning that 1.5 to 3 inches of rain on saturated soils could flood rivers, creeks, streams, and low-lying urban areas.</p>]]></description>
+<content:encoded><![CDATA[<p>NWS Baltimore/Washington issued a Flood Watch for D.C. and nearby Maryland and Virginia suburbs from late Sunday night (Dec. 27) through Monday evening (Dec. 28, 7:00 p.m. EST), warning that 1.5 to 3 inches of rain on saturated soils could flood rivers, creeks, streams, and low-lying urban areas.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Saturday, Dec 26</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5557,15 +5566,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Foreign affairs and defense</category>
 <description><![CDATA[<p>An Israeli shell hit a UNDOF facility in southern Syria, killing two Nepali peacekeepers and injuring 15; the IDF says the hit was inadvertent and will be investigated.</p>]]></description>
 <content:encoded><![CDATA[<p>An Israeli shell hit a UNDOF facility in southern Syria, killing two Nepali peacekeepers and injuring 15; the IDF says the hit was inadvertent and will be investigated.</p>]]></content:encoded>
-</item>
-<item>
-<title>Four states sue OpenAI, Anthropic, Google, Meta and SpaceX to halt frontier AI</title>
-<link>https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html</link>
-<guid isPermaLink="false">alert-2026-12-16::https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html</guid>
-<pubDate>Wed, 16 Dec 2026 07:47:43 -0500</pubDate>
-<category>Science and technology</category>
-<description><![CDATA[<p>The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued leading US and Chinese AI companies in federal court in Rhode Island and asked for a preliminary injunction blocking the US firms from training or releasing cutting-edge models until they prove the systems are safe.</p>]]></description>
-<content:encoded><![CDATA[<p>The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued leading US and Chinese AI companies in federal court in Rhode Island and asked for a preliminary injunction blocking the US firms from training or releasing cutting-edge models until they prove the systems are safe.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
