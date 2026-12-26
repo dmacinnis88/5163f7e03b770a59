@@ -5,8 +5,44 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 16:57:59 -0500</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:55:12 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>SK hynix starts early mass production of HBM4E AI memory</title>
+<link>https://news.skhynix.com/en/mass-production-hbm4e/</link>
+<guid isPermaLink="false">alert-2026-12-26::https://news.skhynix.com/en/mass-production-hbm4e/</guid>
+<pubDate>Sat, 26 Dec 2026 18:55:12 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>SK hynix announced it completed development and began early mass production of its 8-High 32GB HBM4E memory for AI accelerators, built with 32Gb 1c DRAM dies, a 12nm base die, and Advanced MR-MUF packaging. The company claims speeds exceeding 16 Gbps per pin and more than 20% better power efficiency compared with HBM4.</p>]]></description>
+<content:encoded><![CDATA[<p>SK hynix announced it completed development and began early mass production of its 8-High 32GB HBM4E memory for AI accelerators, built with 32Gb 1c DRAM dies, a 12nm base die, and Advanced MR-MUF packaging. The company claims speeds exceeding 16 Gbps per pin and more than 20% better power efficiency compared with HBM4.</p>]]></content:encoded>
+</item>
+<item>
+<title>NASA polls &#x27;go&#x27; for Sunday morning ISS Loop B cooling-pump repair spacewalk</title>
+<link>https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/</link>
+<guid isPermaLink="false">alert-2026-12-26::https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/</guid>
+<pubDate>Sat, 26 Dec 2026 18:55:12 -0500</pubDate>
+<category>Space</category>
+<description><![CDATA[<p>NASA managers polled 'go' Saturday evening for U.S. Spacewalk 103, set to start at 7:30 a.m. EST Sunday, Dec. 27 (coverage at 6:00 a.m. EST). NASA's Anil Menon and CSA's Joshua Kutryk will work to replace a faulty pump module on external cooling Loop B, which shut down unexpectedly on Dec. 21.</p>]]></description>
+<content:encoded><![CDATA[<p>NASA managers polled 'go' Saturday evening for U.S. Spacewalk 103, set to start at 7:30 a.m. EST Sunday, Dec. 27 (coverage at 6:00 a.m. EST). NASA's Anil Menon and CSA's Joshua Kutryk will work to replace a faulty pump module on external cooling Loop B, which shut down unexpectedly on Dec. 21.</p>]]></content:encoded>
+</item>
+<item>
+<title>Tel Aviv protests injure 31 Israeli police officers during second weekend of unrest</title>
+<link>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo</link>
+<guid isPermaLink="false">alert-2026-12-26::https://www.bbc.co.uk/news/articles/c50mmvep8xwzo</guid>
+<pubDate>Sat, 26 Dec 2026 18:55:11 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Pro-Netanyahu demonstrators broke onto Ayalon Highway on Saturday before riot police responded with stun grenades and water cannon, injuring 31 officers and leading to 29 arrests. Former PM Benjamin Netanyahu vowed rallies will continue until PM Gadi Eisenkot's government is ousted, while Eisenkot warned against dangerous incitement.</p>]]></description>
+<content:encoded><![CDATA[<p>Pro-Netanyahu demonstrators broke onto Ayalon Highway on Saturday before riot police responded with stun grenades and water cannon, injuring 31 officers and leading to 29 arrests. Former PM Benjamin Netanyahu vowed rallies will continue until PM Gadi Eisenkot's government is ousted, while Eisenkot warned against dangerous incitement.</p>]]></content:encoded>
+</item>
+<item>
+<title>Beirut suspends all flights until Monday midday as Hezbollah supporters block airport roads</title>
+<link>https://www.bbc.co.uk/news/articles/c6y44ped40gzo</link>
+<guid isPermaLink="false">alert-2026-12-26::https://www.bbc.co.uk/news/articles/c6y44ped40gzo</guid>
+<pubDate>Sat, 26 Dec 2026 18:55:11 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Beirut airport authorities suspended all flights from 06:00 local Sunday (11:00 p.m. EST Saturday) until midday Monday because airline crews and workers cannot reach the airport past burning tires, dirt, and rubble. Heavy gunfire was also reported in Khaldeh south of Beirut after protests resumed following a two-day Christmas pause.</p>]]></description>
+<content:encoded><![CDATA[<p>Beirut airport authorities suspended all flights from 06:00 local Sunday (11:00 p.m. EST Saturday) until midday Monday because airline crews and workers cannot reach the airport past burning tires, dirt, and rubble. Heavy gunfire was also reported in Khaldeh south of Beirut after protests resumed following a two-day Christmas pause.</p>]]></content:encoded>
+</item>
 <item>
 <title>Update: U.S. Air Force moves 16+ aerial refueling tankers into Florida amid Cuba tensions</title>
 <link>https://www.cnn.com/2026/12/26/politics/us-military-cuba</link>
@@ -5638,15 +5674,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Local news</category>
 <description><![CDATA[<p>A judge revoked blogger Aidan Kearney's bail for discussing grand jury testimony on a November livestream. He faces witness-intimidation charges tied to the Karen Read case, with trial set for February.</p>]]></description>
 <content:encoded><![CDATA[<p>A judge revoked blogger Aidan Kearney's bail for discussing grand jury testimony on a November livestream. He faces witness-intimidation charges tied to the Karen Read case, with trial set for February.</p>]]></content:encoded>
-</item>
-<item>
-<title>Superconductivity reached near water&#x27;s freezing point, under extreme pressure</title>
-<link>https://www.sciencenews.org/article/superconductor-zero-degrees-celsius</link>
-<guid isPermaLink="false">alert-2026-12-16::https://www.sciencenews.org/article/superconductor-zero-degrees-celsius</guid>
-<pubDate>Wed, 16 Dec 2026 18:50:55 -0500</pubDate>
-<category>Science and technology</category>
-<description><![CDATA[<p>Three independent teams report in Nature that a lanthanum-scandium-hydride compressed in a diamond anvil cell superconducts up to about 270 K (about -3 C), beating the old ~250 K record. It only works at pressures millions of times sea level, so there are no practical uses yet, but physicists call it a major proof of principle.</p>]]></description>
-<content:encoded><![CDATA[<p>Three independent teams report in Nature that a lanthanum-scandium-hydride compressed in a diamond anvil cell superconducts up to about 270 K (about -3 C), beating the old ~250 K record. It only works at pressures millions of times sea level, so there are no practical uses yet, but physicists call it a major proof of principle.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
