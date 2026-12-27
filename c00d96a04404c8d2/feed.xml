@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:56:47 -0500</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:51:13 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nor&#x27;easter brings DC Flood Watch and Wind Advisory, Boston High Wind Warning</title>
+<link>https://www.fox5dc.com/news/dc-area-noreaster-flood-high-wind-watches-dec-27-28</link>
+<guid isPermaLink="false">alert-2026-12-27::https://www.fox5dc.com/news/dc-area-noreaster-flood-high-wind-watches-dec-27-28</guid>
+<pubDate>Sun, 27 Dec 2026 14:51:13 -0500</pubDate>
+<category>Weather</category>
+<description><![CDATA[<p>NWS has a Flood Watch for DC from 1 a.m. through 7 p.m. Monday with 1 to 3 inches of rain and a Wind Advisory for Monday with gusts of 40 to 55 mph (isolated 60). In Boston, a High Wind Warning (gusts up to 60 mph) and a Coastal Flood Warning cover Monday.</p>]]></description>
+<content:encoded><![CDATA[<p>NWS has a Flood Watch for DC from 1 a.m. through 7 p.m. Monday with 1 to 3 inches of rain and a Wind Advisory for Monday with gusts of 40 to 55 mph (isolated 60). In Boston, a High Wind Warning (gusts up to 60 mph) and a Coastal Flood Warning cover Monday.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Sunday, Dec 27</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5520,33 +5529,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>US politics</category>
 <description><![CDATA[<p>After the House's 415-5 vote, the Senate voted 98-1 to override Trump's veto of the Epstein Files Transparency Act II, making it law and compelling the Justice Department to release its remaining Epstein files. Sen. Tommy Tuberville was the lone no.</p>]]></description>
 <content:encoded><![CDATA[<p>After the House's 415-5 vote, the Senate voted 98-1 to override Trump's veto of the Epstein Files Transparency Act II, making it law and compelling the Justice Department to release its remaining Epstein files. Sen. Tommy Tuberville was the lone no.</p>]]></content:encoded>
-</item>
-<item>
-<title>Congress passes ban on Chinese cars through 2042, sends it to Trump</title>
-<link>https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html</link>
-<guid isPermaLink="false">alert-2026-12-17::https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html</guid>
-<pubDate>Thu, 17 Dec 2026 11:51:26 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The bipartisan Connected Vehicle Security Act bars vehicles from China, Russia, Iran and North Korea until at least 2042, with Commerce able to grant exemptions or extend the ban.</p>]]></description>
-<content:encoded><![CDATA[<p>The bipartisan Connected Vehicle Security Act bars vehicles from China, Russia, Iran and North Korea until at least 2042, with Commerce able to grant exemptions or extend the ban.</p>]]></content:encoded>
-</item>
-<item>
-<title>Iran hits at least eight oil tankers in a day, the most since the war began</title>
-<link>https://www.brecorder.com/news/40454104</link>
-<guid isPermaLink="false">alert-2026-12-17::https://www.brecorder.com/news/40454104</guid>
-<pubDate>Thu, 17 Dec 2026 11:51:25 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Reuters, citing maritime security sources: Iran struck at least eight tankers across the Middle East in 24 hours, the most in a single day since the war began in February, hitting ships Gulf producers use to slip oil past the US blockade. Oil prices rose more than 3%.</p>]]></description>
-<content:encoded><![CDATA[<p>Reuters, citing maritime security sources: Iran struck at least eight tankers across the Middle East in 24 hours, the most in a single day since the war began in February, hitting ships Gulf producers use to slip oil past the US blockade. Oil prices rose more than 3%.</p>]]></content:encoded>
-</item>
-<item>
-<title>House overrides Trump&#x27;s Epstein files veto, 415-5</title>
-<link>https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105</link>
-<guid isPermaLink="false">alert-2026-12-17::https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105</guid>
-<pubDate>Thu, 17 Dec 2026 10:56:17 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>In the first veto override of Trump's second term, the House voted 415-5 to override his veto of the Epstein Files Transparency Act II less than 12 hours after his veto message arrived. The bill goes to the Senate, where it also needs two-thirds and is expected to follow quickly.</p>]]></description>
-<content:encoded><![CDATA[<p>In the first veto override of Trump's second term, the House voted 415-5 to override his veto of the Epstein Files Transparency Act II less than 12 hours after his veto message arrived. The bill goes to the Senate, where it also needs two-thirds and is expected to follow quickly.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
