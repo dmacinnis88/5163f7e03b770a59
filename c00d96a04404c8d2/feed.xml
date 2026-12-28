@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 28 Dec 2026 06:45:55 -0500</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:55:47 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Putin admits Russian missile entered Finland, blames &#x27;technical malfunction&#x27;</title>
+<link>https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625</link>
+<guid isPermaLink="false">alert-2026-12-28::https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625</guid>
+<pubDate>Mon, 28 Dec 2026 13:55:47 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>In a call he initiated with Finnish President Alexander Stubb, Putin acknowledged the cruise missile shot down over Finland on Dec. 23 was Russian and blamed a technical fault; Stubb says Putin apologized and Russia had tried and failed to shoot it down over Lake Ladoga.</p>]]></description>
+<content:encoded><![CDATA[<p>In a call he initiated with Finnish President Alexander Stubb, Putin acknowledged the cruise missile shot down over Finland on Dec. 23 was Russian and blamed a technical fault; Stubb says Putin apologized and Russia had tried and failed to shoot it down over Lake Ladoga.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Monday, Dec 28</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5454,33 +5463,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>US politics</category>
 <description><![CDATA[<p>U.S. District Judge Margaret Garnett sentenced Luigi Mangione to 425 months (35 years and 5 months) in federal prison on Friday for stalking and fatally shooting UnitedHealthcare CEO Brian Thompson in Manhattan in 2024, rejecting federal prosecutors' request for a life sentence.</p>]]></description>
 <content:encoded><![CDATA[<p>U.S. District Judge Margaret Garnett sentenced Luigi Mangione to 425 months (35 years and 5 months) in federal prison on Friday for stalking and fatally shooting UnitedHealthcare CEO Brian Thompson in Manhattan in 2024, rejecting federal prosecutors' request for a life sentence.</p>]]></content:encoded>
-</item>
-<item>
-<title>Google launches Gemini Helium, faster workhorse AI model replacing Hydrogen</title>
-<link>https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html</link>
-<guid isPermaLink="false">alert-2026-12-18::https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html</guid>
-<pubDate>Fri, 18 Dec 2026 11:51:43 -0500</pubDate>
-<category>Science and technology</category>
-<description><![CDATA[<p>Google rolled out Gemini Helium across its API, Gemini app, and Search, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1M-token context window. Google says the model uses over 40% fewer output tokens than Gemini Hydrogen, scores 55 on Artificial Analysis Intelligence Index v5.1 (up from 50), and cuts estimated coding costs by 20% to 30% in internal tests.</p>]]></description>
-<content:encoded><![CDATA[<p>Google rolled out Gemini Helium across its API, Gemini app, and Search, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1M-token context window. Google says the model uses over 40% fewer output tokens than Gemini Hydrogen, scores 55 on Artificial Analysis Intelligence Index v5.1 (up from 50), and cuts estimated coding costs by 20% to 30% in internal tests.</p>]]></content:encoded>
-</item>
-<item>
-<title>Congress passes first five-year farm bill since 2018, delaying SNAP cuts</title>
-<link>https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts</link>
-<guid isPermaLink="false">alert-2026-12-18::https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts</guid>
-<pubDate>Fri, 18 Dec 2026 11:51:43 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>The Senate voted 88-9 to pass a sweeping five-year farm bill after clearing the House 376-43 last week, sending it to President Trump's desk. The legislation delays planned federal SNAP cuts for two years and preempts certain state and local pesticide regulations.</p>]]></description>
-<content:encoded><![CDATA[<p>The Senate voted 88-9 to pass a sweeping five-year farm bill after clearing the House 376-43 last week, sending it to President Trump's desk. The legislation delays planned federal SNAP cuts for two years and preempts certain state and local pesticide regulations.</p>]]></content:encoded>
-</item>
-<item>
-<title>ESA investigating failed separation of BepiColombo sunshield at Mercury</title>
-<link>https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</link>
-<guid isPermaLink="false">alert-2026-12-18::https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</guid>
-<pubDate>Fri, 18 Dec 2026 10:53:59 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>ESA says indirect observables show the MOSIF sunshield remains attached to the Mercury Planetary Orbiter despite initial telemetry indicating separation. The spacecraft is safe heading into eclipse season and solar conjunction, with an update expected by mid-January.</p>]]></description>
-<content:encoded><![CDATA[<p>ESA says indirect observables show the MOSIF sunshield remains attached to the Mercury Planetary Orbiter despite initial telemetry indicating separation. The spacecraft is safe heading into eclipse season and solar conjunction, with an update expected by mid-January.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
