@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 07:00:07 -0500</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 10:56:42 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Google says hacker stole code from two Gemini 4 AI models over Christmas</title>
+<link>https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas</link>
+<guid isPermaLink="false">alert-2026-12-29::https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas</guid>
+<pubDate>Tue, 29 Dec 2026 10:56:42 -0500</pubDate>
+<category>Science and technology</category>
+<description><![CDATA[<p>Google says a hacker used a vulnerability involving an employee credential to break into a cloud testing environment on Dec. 24–25 and steal copies of code from two Gemini 4 models (Hydrogen and Carbon); Google says it found no model tampering or access to customer, user or training data, or to its unreleased models, and is working with law enforcement.</p>]]></description>
+<content:encoded><![CDATA[<p>Google says a hacker used a vulnerability involving an employee credential to break into a cloud testing environment on Dec. 24–25 and steal copies of code from two Gemini 4 models (Hydrogen and Carbon); Google says it found no model tampering or access to customer, user or training data, or to its unreleased models, and is working with law enforcement.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Tuesday, Dec 29</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5504,15 +5513,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Science and technology</category>
 <description><![CDATA[<p>OpenAI posted four manuscripts and Lean formalizations to its official math repository claiming an unnamed internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture—one of the seven Millennium Prize problems—for all elliptic curves over the rationals. The results are OpenAI's own claims and have not yet been independently verified or peer-reviewed.</p>]]></description>
 <content:encoded><![CDATA[<p>OpenAI posted four manuscripts and Lean formalizations to its official math repository claiming an unnamed internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture—one of the seven Millennium Prize problems—for all elliptic curves over the rationals. The results are OpenAI's own claims and have not yet been independently verified or peer-reviewed.</p>]]></content:encoded>
-</item>
-<item>
-<title>Romania accuses Russia of drone attacks on three cargo ships in NATO waters</title>
-<link>https://www.bbc.com/news/articles/ck1wrwzzd1vxo</link>
-<guid isPermaLink="false">alert-2026-12-19::https://www.bbc.com/news/articles/ck1wrwzzd1vxo</guid>
-<pubDate>Sat, 19 Dec 2026 10:47:41 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Romanian President Nicușor Dan formally blamed Russia for Friday's three-wave drone strikes on three commercial ships in Romania's Black Sea waters, saying flight paths trace them to occupied Crimea. The Turkish captain of the most damaged vessel is missing as Romania consults NATO allies and EU Council President António Costa condemned the attacks.</p>]]></description>
-<content:encoded><![CDATA[<p>Romanian President Nicușor Dan formally blamed Russia for Friday's three-wave drone strikes on three commercial ships in Romania's Black Sea waters, saying flight paths trace them to occupied Crimea. The Turkish captain of the most damaged vessel is missing as Romania consults NATO allies and EU Council President António Costa condemned the attacks.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
