@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 31 Dec 2026 06:47:10 -0500</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:53:44 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Virginia declares state of emergency over AI-fueled cyberattacks, activates National Guard</title>
+<link>https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/</link>
+<guid isPermaLink="false">alert-2026-12-31::https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/</guid>
+<pubDate>Thu, 31 Dec 2026 14:53:44 -0500</pubDate>
+<category>Local news</category>
+<description><![CDATA[<p>Gov. Spanberger signed Executive Order 27 after cyberattacks hit two more state agencies over Christmas; it activates Virginia National Guard members for cybersecurity operations and authorizes emergency procurement.</p>]]></description>
+<content:encoded><![CDATA[<p>Gov. Spanberger signed Executive Order 27 after cyberattacks hit two more state agencies over Christmas; it activates Virginia National Guard members for cybersecurity operations and authorizes emergency procurement.</p>]]></content:encoded>
+</item>
 <item>
 <title>Weather: Thursday, Dec 31</title>
 <link>https://forecast.weather.gov/MapClick.php?lat=38.8951&amp;lon=-77.0364</link>
@@ -5639,24 +5648,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Science and technology</category>
 <description><![CDATA[<p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged pricing, claiming stronger coding and business-task performance and adding a new 3D Build artifact for CAD-exportable models. Opus 5.6 also introduces Anthropic's controversial external restrictions blocking LLM pre-training and advanced AI R&amp;D assistance—limits that do not apply to Anthropic's internal models.</p>]]></description>
 <content:encoded><![CDATA[<p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged pricing, claiming stronger coding and business-task performance and adding a new 3D Build artifact for CAD-exportable models. Opus 5.6 also introduces Anthropic's controversial external restrictions blocking LLM pre-training and advanced AI R&amp;D assistance—limits that do not apply to Anthropic's internal models.</p>]]></content:encoded>
-</item>
-<item>
-<title>AT&amp;T, T-Mobile, and Verizon JV selects AST SpaceMobile as first direct-to-device satellite partner</title>
-<link>https://www.t-mobile.com/news/business/att-t-mobile-and-verizon-jv-selects-ast-spacemobile</link>
-<guid isPermaLink="false">alert-2026-12-21::https://www.t-mobile.com/news/business/att-t-mobile-and-verizon-jv-selects-ast-spacemobile</guid>
-<pubDate>Mon, 21 Dec 2026 09:53:25 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>The joint venture of AT&amp;T, T-Mobile, and Verizon has agreed in principle to make AST SpaceMobile its first strategic direct-to-device satellite partner using carrier spectrum on existing smartphones, targeting commercial service in 2027 while keeping existing carrier-satellite agreements in place (confirmed by Reuters).</p>]]></description>
-<content:encoded><![CDATA[<p>The joint venture of AT&amp;T, T-Mobile, and Verizon has agreed in principle to make AST SpaceMobile its first strategic direct-to-device satellite partner using carrier spectrum on existing smartphones, targeting commercial service in 2027 while keeping existing carrier-satellite agreements in place (confirmed by Reuters).</p>]]></content:encoded>
-</item>
-<item>
-<title>OpenAI launches Voyager program for unreleased GPT-Ada model as AI labs float gated frontier deals</title>
-<link>https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models</link>
-<guid isPermaLink="false">alert-2026-12-21::https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models</guid>
-<pubDate>Mon, 21 Dec 2026 08:57:12 -0500</pubDate>
-<category>Science and technology</category>
-<description><![CDATA[<p>OpenAI announced Voyager, a gated program giving vetted corporate and research partners access to its unreleased frontier model GPT-Ada and internal in-development models for chip design, AI infrastructure, and engineering. Axios reports both OpenAI and Anthropic have floated bespoke deals—some involving nine-figure discussions—for unreleased frontier AI access, signaling a major shift away from broad public releases.</p>]]></description>
-<content:encoded><![CDATA[<p>OpenAI announced Voyager, a gated program giving vetted corporate and research partners access to its unreleased frontier model GPT-Ada and internal in-development models for chip design, AI infrastructure, and engineering. Axios reports both OpenAI and Anthropic have floated bespoke deals—some involving nine-figure discussions—for unreleased frontier AI access, signaling a major shift away from broad public releases.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
