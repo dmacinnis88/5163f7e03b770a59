@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 02 Jan 2027 09:54:02 -0500</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:54:15 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trump vows &#x27;total victory&#x27; over Iran; fate of Supreme Leader Khamenei still unconfirmed</title>
+<link>https://www.inquirer.com/wires/ap/us-israel-target-irans-leaders-tehrans-retaliation-kills-least-16-across-gulf-20270102.html</link>
+<guid isPermaLink="false">alert-2027-01-02::https://www.inquirer.com/wires/ap/us-israel-target-irans-leaders-tehrans-retaliation-kills-least-16-across-gulf-20270102.html</guid>
+<pubDate>Sat, 02 Jan 2027 11:54:15 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Trump said US-Israeli operations will continue until 'total victory,' defined as Iran never getting a nuclear weapon. The White House hasn't confirmed the fate of Mojtaba Khamenei after Israeli strikes targeting him, and CIA Director Ratcliffe claims Iran authorized chemical and biological attacks on US assets (AP).</p>]]></description>
+<content:encoded><![CDATA[<p>Trump said US-Israeli operations will continue until 'total victory,' defined as Iran never getting a nuclear weapon. The White House hasn't confirmed the fate of Mojtaba Khamenei after Israeli strikes targeting him, and CIA Director Ratcliffe claims Iran authorized chemical and biological attacks on US assets (AP).</p>]]></content:encoded>
+</item>
 <item>
 <title>US military suspends Strait of Hormuz transit support after new Iran strikes</title>
 <link>https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news</link>
@@ -5263,69 +5272,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>US politics</category>
 <description><![CDATA[<p>U.S. District Judge Myong J. Joun in Boston issued an administrative stay pausing the policy through Jan. 8, 2027, to allow time for briefing and prevent irreparable harm. The temporary order is not a ruling on the merits.</p>]]></description>
 <content:encoded><![CDATA[<p>U.S. District Judge Myong J. Joun in Boston issued an administrative stay pausing the policy through Jan. 8, 2027, to allow time for briefing and prevent irreparable harm. The temporary order is not a ruling on the merits.</p>]]></content:encoded>
-</item>
-<item>
-<title>NASA Curiosity rover becomes longest-operating surface mission on another world</title>
-<link>https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/</guid>
-<pubDate>Wed, 23 Dec 2026 11:52:51 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>On Dec. 23, 2026, NASA Curiosity Mars rover reached its 5,112th Martian day (sol) since landing in Gale Crater in 2012, passing Opportunity record of 5,111 sols. NASA also released a 57-image selfie taken in Valle Grande on Mount Sharp, Curiosity first in five years.</p>]]></description>
-<content:encoded><![CDATA[<p>On Dec. 23, 2026, NASA Curiosity Mars rover reached its 5,112th Martian day (sol) since landing in Gale Crater in 2012, passing Opportunity record of 5,111 sols. NASA also released a 57-image selfie taken in Valle Grande on Mount Sharp, Curiosity first in five years.</p>]]></content:encoded>
-</item>
-<item>
-<title>New from SpaceX: Starshield and Starlink in Ukraine</title>
-<link>https://www.spacex.com/updates</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.spacex.com/updates</guid>
-<pubDate>Wed, 23 Dec 2026 11:52:50 -0500</pubDate>
-<category>Space</category>
-<description><![CDATA[<p>SpaceX published a clarification saying Ukraine has whitelisted 350,000+ commercial Starlink terminals, roughly 3,500 Air Force CSCO-contracted Starshield Roaming lines exclude drone and aviation use, and unauthorized drone use was extensive, largely via retail Starlink Minis. SpaceX says it voluntarily lifted its 80-mph speed cap on UGSP lines in Ukrainian-held areas while keeping it in Russian-controlled territory, and expects the U.S. government-owned Space Data Network to be fully capable in Ukraine in the coming weeks.</p>]]></description>
-<content:encoded><![CDATA[<p>SpaceX published a clarification saying Ukraine has whitelisted 350,000+ commercial Starlink terminals, roughly 3,500 Air Force CSCO-contracted Starshield Roaming lines exclude drone and aviation use, and unauthorized drone use was extensive, largely via retail Starlink Minis. SpaceX says it voluntarily lifted its 80-mph speed cap on UGSP lines in Ukrainian-held areas while keeping it in Russian-controlled territory, and expects the U.S. government-owned Space Data Network to be fully capable in Ukraine in the coming weeks.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Israel agrees to Syria dialogue after Eisenkot-Trump talks</title>
-<link>https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table</guid>
-<pubDate>Wed, 23 Dec 2026 10:56:29 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Following Tuesday's Mar-a-Lago meeting, Israeli PM Gadi Eisenkot says Israel agreed to a dialogue on Syria with the format undecided. Trump said he believes Israel will withdraw from occupied Syrian territory, while Eisenkot told Israeli press no withdrawal issue came up and ruled one out absent security arrangements.</p>]]></description>
-<content:encoded><![CDATA[<p>Following Tuesday's Mar-a-Lago meeting, Israeli PM Gadi Eisenkot says Israel agreed to a dialogue on Syria with the format undecided. Trump said he believes Israel will withdraw from occupied Syrian territory, while Eisenkot told Israeli press no withdrawal issue came up and ruled one out absent security arrangements.</p>]]></content:encoded>
-</item>
-<item>
-<title>UAE &#x27;Spy Sheikh&#x27; donates 49% stake in Trump crypto venture ahead of Democratic probes</title>
-<link>https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html</guid>
-<pubDate>Wed, 23 Dec 2026 10:56:28 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>An entity backed by UAE national security adviser Sheikh Tahnoon bin Zayed Al Nahyan donated its 49% stake in World Liberty Financial to a U.S. charitable trust overseen by former Sen. Tom Harkin, less than two weeks before Democrats gain congressional subpoena power. The UAE government confirmed the divestment.</p>]]></description>
-<content:encoded><![CDATA[<p>An entity backed by UAE national security adviser Sheikh Tahnoon bin Zayed Al Nahyan donated its 49% stake in World Liberty Financial to a U.S. charitable trust overseen by former Sen. Tom Harkin, less than two weeks before Democrats gain congressional subpoena power. The UAE government confirmed the divestment.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Finland says shot-down airborne object crossed from Russia</title>
-<link>https://www.yahoo.com/news/world/articles/finlands-air-force-says-shot-134347039.html</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.yahoo.com/news/world/articles/finlands-air-force-says-shot-134347039.html</guid>
-<pubDate>Wed, 23 Dec 2026 10:56:28 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Finnish Air Force Commander Maj. Gen. Timo Herranen says radar imagery shows the object shot down near Pihtipudas crossed Finland's eastern border from Russia; officials have not confirmed whether it was a drone or a missile and are investigating a suspected violation of territorial sovereignty.</p>]]></description>
-<content:encoded><![CDATA[<p>Finnish Air Force Commander Maj. Gen. Timo Herranen says radar imagery shows the object shot down near Pihtipudas crossed Finland's eastern border from Russia; officials have not confirmed whether it was a drone or a missile and are investigating a suspected violation of territorial sovereignty.</p>]]></content:encoded>
-</item>
-<item>
-<title>Update: Ukraine barrage toll climbs to 16-19 dead; Zelenskyy says Kyiv dam targeted</title>
-<link>https://wtop.com/world/2026/12/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/</link>
-<guid isPermaLink="false">alert-2026-12-23::https://wtop.com/world/2026/12/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/</guid>
-<pubDate>Wed, 23 Dec 2026 09:54:38 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>AP reports 16 killed across Kyiv, Zaporizhzhia, and Dnipropetrovsk (Reuters puts the toll at least 19), up from 14 earlier Wednesday. Zelenskyy says Russia fired 36 ballistic missiles, 40 cruise/air-launched missiles, and 240+ drones and targeted the Kyiv Hydroelectric Power Plant dam ahead of tonight's Christmas ceasefire.</p>]]></description>
-<content:encoded><![CDATA[<p>AP reports 16 killed across Kyiv, Zaporizhzhia, and Dnipropetrovsk (Reuters puts the toll at least 19), up from 14 earlier Wednesday. Zelenskyy says Russia fired 36 ballistic missiles, 40 cruise/air-launched missiles, and 240+ drones and targeted the Kyiv Hydroelectric Power Plant dam ahead of tonight's Christmas ceasefire.</p>]]></content:encoded>
-</item>
-<item>
-<title>Core PCE inflation rises to 3.4% YoY in November, highest since 2023</title>
-<link>https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026</guid>
-<pubDate>Wed, 23 Dec 2026 09:54:38 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>BEA reports November headline PCE slowed to +0.1% MoM (+3.8% YoY, down from 3.9% in October), while core PCE rose +0.2% MoM to +3.4% YoY (up from 3.3%). Personal income increased 0.3% and consumer spending rose 0.4%.</p>]]></description>
-<content:encoded><![CDATA[<p>BEA reports November headline PCE slowed to +0.1% MoM (+3.8% YoY, down from 3.9% in October), while core PCE rose +0.2% MoM to +3.4% YoY (up from 3.3%). Personal income increased 0.3% and consumer spending rose 0.4%.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
