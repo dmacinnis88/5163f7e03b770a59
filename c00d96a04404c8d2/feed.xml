@@ -5,8 +5,17 @@
 <link>https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml</link>
 <description>Curated articles from the Daily Dilly brief</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 02 Jan 2027 13:48:00 -0500</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 14:54:31 -0500</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/dmacinnis88/5163f7e03b770a59/main/c00d96a04404c8d2/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Saudi Arabia says Iran targeted four industrial sites in Jubail</title>
+<link>https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations</link>
+<guid isPermaLink="false">alert-2027-01-02::https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations</guid>
+<pubDate>Sat, 02 Jan 2027 14:54:31 -0500</pubDate>
+<category>Foreign affairs and defense</category>
+<description><![CDATA[<p>Saudi Arabia's defense ministry said attacks originating from Iran targeted Chevron Phillips Chemical, Saudi Kayan, Sadara and Satorp facilities in Jubail. The ministry did not report any casualties or specify the extent of the damage.</p>]]></description>
+<content:encoded><![CDATA[<p>Saudi Arabia's defense ministry said attacks originating from Iran targeted Chevron Phillips Chemical, Saudi Kayan, Sadara and Satorp facilities in Jubail. The ministry did not report any casualties or specify the extent of the damage.</p>]]></content:encoded>
+</item>
 <item>
 <title>Trump says Iran&#x27;s Supreme Leader Mojtaba Khamenei was killed in US-Israeli strikes</title>
 <link>https://www.inquirer.com/wires/ap/trump-says-iran-supreme-leader-ayatollah-mojtaba-khamenei-was-killed-new-round-strikes-20270102.html</link>
@@ -5200,69 +5209,6 @@ wc -c /workspace/news-feed/site/c00d96a04404c8d2/feed.xml
 <category>Foreign affairs and defense</category>
 <description><![CDATA[<p>Ukrainian President Volodymyr Zelensky told Axios he warned President Trump ahead of Russia's deadly pre-ceasefire strikes, and Trump confirmed he asked Moscow not to attack. Zelensky said Trump promised to expedite delayed Patriot interceptors, revealed Kyiv privately proposed extending the holiday truce past Jan. 8, and objected to U.S. envoys' push for Russia-Europe security architecture talks during wartime.</p>]]></description>
 <content:encoded><![CDATA[<p>Ukrainian President Volodymyr Zelensky told Axios he warned President Trump ahead of Russia's deadly pre-ceasefire strikes, and Trump confirmed he asked Moscow not to attack. Zelensky said Trump promised to expedite delayed Patriot interceptors, revealed Kyiv privately proposed extending the holiday truce past Jan. 8, and objected to U.S. envoys' push for Russia-Europe security architecture talks during wartime.</p>]]></content:encoded>
-</item>
-<item>
-<title>Tesla delivers first steering-wheel-free Cybercab to a private customer</title>
-<link>https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/</link>
-<guid isPermaLink="false">alert-2026-12-23::https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/</guid>
-<pubDate>Wed, 23 Dec 2026 14:54:13 -0500</pubDate>
-<category>Science and technology</category>
-<description><![CDATA[<p>Tesla delivered its first Cybercab — a two-seater robotaxi without a steering wheel or pedals — to Matt Holm, president of the Tesla Owners Club of Austin, for $29,990 plus $299/month, restricted to approved robotaxi zones (Austin, Dallas, Miami) amid an active NHTSA safety-standards investigation. Musk said on X it 'delivered itself, naturally,' though a follow-up video from Holm showed him moving it into his driveway with a touchscreen joystick.</p>]]></description>
-<content:encoded><![CDATA[<p>Tesla delivered its first Cybercab — a two-seater robotaxi without a steering wheel or pedals — to Matt Holm, president of the Tesla Owners Club of Austin, for $29,990 plus $299/month, restricted to approved robotaxi zones (Austin, Dallas, Miami) amid an active NHTSA safety-standards investigation. Musk said on X it 'delivered itself, naturally,' though a follow-up video from Holm showed him moving it into his driveway with a touchscreen joystick.</p>]]></content:encoded>
-</item>
-<item>
-<title>EU and Israel agree on joint roadmap to reset relations under PM Gadi Eisenkot</title>
-<link>https://www.timesofisrael.com/eu-agrees-on-roadmap-to-reset-relations-with-israel-under-new-eisenkot-government/</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.timesofisrael.com/eu-agrees-on-roadmap-to-reset-relations-with-israel-under-new-eisenkot-government/</guid>
-<pubDate>Wed, 23 Dec 2026 14:54:13 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>The European Commission announced a joint roadmap to reset ties with Israel after Eisenkot's government reinstated administrative detention to curb extremist West Bank violence. The EU says it is ready to invite FM Yair Lapid to a Foreign Affairs Council meeting, revive Association Agreement subcommittees, discuss Horizon Europe research ties, and review bilateral funding, while Israel pledged steps on the 20-point Gaza peace plan, EU staff access to Gaza, and Palestinian Authority financial stability.</p>]]></description>
-<content:encoded><![CDATA[<p>The European Commission announced a joint roadmap to reset ties with Israel after Eisenkot's government reinstated administrative detention to curb extremist West Bank violence. The EU says it is ready to invite FM Yair Lapid to a Foreign Affairs Council meeting, revive Association Agreement subcommittees, discuss Horizon Europe research ties, and review bilateral funding, while Israel pledged steps on the 20-point Gaza peace plan, EU staff access to Gaza, and Palestinian Authority financial stability.</p>]]></content:encoded>
-</item>
-<item>
-<title>NH pilot Andrew Mahn says he received asylum in Russia (paywall)</title>
-<link>https://www.bostonglobe.com/2026/12/23/metro/andrew-mahn-asylum-russia-new-hampshire-missing-plane/</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.bostonglobe.com/2026/12/23/metro/andrew-mahn-asylum-russia-new-hampshire-missing-plane/</guid>
-<pubDate>Wed, 23 Dec 2026 13:54:05 -0500</pubDate>
-<category>Local news</category>
-<description><![CDATA[<p>Update: Convicted fraudster Andrew W. Mahn, 31 — whose missing New Hampshire plane turned up in Quebec last week — told The Boston Globe from Moscow on Wednesday that Russia granted him asylum. He said he fled after learning authorities were pursuing additional charges tied to a hack of former employer Motorola (paywall).</p>]]></description>
-<content:encoded><![CDATA[<p>Update: Convicted fraudster Andrew W. Mahn, 31 — whose missing New Hampshire plane turned up in Quebec last week — told The Boston Globe from Moscow on Wednesday that Russia granted him asylum. He said he fled after learning authorities were pursuing additional charges tied to a hack of former employer Motorola (paywall).</p>]]></content:encoded>
-</item>
-<item>
-<title>Southern Peru landslide death toll climbs to at least 54</title>
-<link>https://www.devdiscourse.com/article/international/4025327-death-toll-from-landslide-in-southern-peru-climbs-to-54</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.devdiscourse.com/article/international/4025327-death-toll-from-landslide-in-southern-peru-climbs-to-54</guid>
-<pubDate>Wed, 23 Dec 2026 13:54:03 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Regional authorities said Wednesday at least 54 people have been killed and 60 remain missing after a landslide in southern Peru amid heavy rains tied to what could be the strongest El Niño on record (Reuters via Devdiscourse).</p>]]></description>
-<content:encoded><![CDATA[<p>Regional authorities said Wednesday at least 54 people have been killed and 60 remain missing after a landslide in southern Peru amid heavy rains tied to what could be the strongest El Niño on record (Reuters via Devdiscourse).</p>]]></content:encoded>
-</item>
-<item>
-<title>DHS fires ICE officer who fatally shot Colombian father in Maine</title>
-<link>https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136</guid>
-<pubDate>Wed, 23 Dec 2026 13:54:03 -0500</pubDate>
-<category>US politics</category>
-<description><![CDATA[<p>DHS fired ICE officer David Brouillette, who fatally shot 25-year-old Colombian father Johan Sebastián Durán Guerrero in Biddeford, Maine on July 13. DHS told NBC News (first reported by the New York Times) he was terminated over 'improper use' of an official database rather than for his actions in the shooting.</p>]]></description>
-<content:encoded><![CDATA[<p>DHS fired ICE officer David Brouillette, who fatally shot 25-year-old Colombian father Johan Sebastián Durán Guerrero in Biddeford, Maine on July 13. DHS told NBC News (first reported by the New York Times) he was terminated over 'improper use' of an official database rather than for his actions in the shooting.</p>]]></content:encoded>
-</item>
-<item>
-<title>U.S. declares detained American Mahmood Habibi dead in Afghanistan</title>
-<link>https://www.cnn.com/2026/12/23/politics/mahmood-habibi-american-afghanistan-death</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.cnn.com/2026/12/23/politics/mahmood-habibi-american-afghanistan-death</guid>
-<pubDate>Wed, 23 Dec 2026 13:54:02 -0500</pubDate>
-<category>Foreign affairs and defense</category>
-<description><![CDATA[<p>Naturalized U.S. citizen Mahmood Habibi, detained by the Taliban in Kabul more than four years ago, has been declared dead after genetic samples provided by the Taliban via a third party matched his DNA. State Department spokesperson Tommy Pigott confirmed the death Wednesday; Habibi's family was notified Tuesday and is pressing for the return of his remains (CNN).</p>]]></description>
-<content:encoded><![CDATA[<p>Naturalized U.S. citizen Mahmood Habibi, detained by the Taliban in Kabul more than four years ago, has been declared dead after genetic samples provided by the Taliban via a third party matched his DNA. State Department spokesperson Tommy Pigott confirmed the death Wednesday; Habibi's family was notified Tuesday and is pressing for the return of his remains (CNN).</p>]]></content:encoded>
-</item>
-<item>
-<title>SpaceX reportedly plans ~$250B Nvidia chip buy in 2027, gets record rebates</title>
-<link>https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/</link>
-<guid isPermaLink="false">alert-2026-12-23::https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/</guid>
-<pubDate>Wed, 23 Dec 2026 13:54:01 -0500</pubDate>
-<category>Science and technology</category>
-<description><![CDATA[<p>The New York Times reported Wednesday that SpaceX plans to buy about $250 billion in Nvidia chips in 2027 (roughly a third of Nvidia's projected $700 billion in annual sales). Nvidia reportedly gave SpaceX larger rebates than all other customers combined in some recent quarters, plus priority deliveries, repairs, and engineering support, making SpaceX its biggest customer (Forbes free summary; TNW).</p>]]></description>
-<content:encoded><![CDATA[<p>The New York Times reported Wednesday that SpaceX plans to buy about $250 billion in Nvidia chips in 2027 (roughly a third of Nvidia's projected $700 billion in annual sales). Nvidia reportedly gave SpaceX larger rebates than all other customers combined in some recent quarters, plus priority deliveries, repairs, and engineering support, making SpaceX its biggest customer (Forbes free summary; TNW).</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
